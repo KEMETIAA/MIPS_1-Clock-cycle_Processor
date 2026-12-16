@@ -1,0 +1,51 @@
+v 4
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "InstructionMemory.vhd" "72a8f80db4894b8bd86e24f17e2055eb89b22c2f" "20261216213641.321":
+  entity instructionmemory at 1( 0) + 0 on 1785;
+  architecture behavioral of instructionmemory at 14( 317) + 0 on 1786;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "DataMemory.vhd" "7957532b44c0c7404f1754514f2f43ac3830f60a" "20261216213641.197":
+  entity datamemory at 1( 0) + 0 on 1783;
+  architecture behavioral of datamemory at 16( 392) + 0 on 1784;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "Control.vhd" "ba6b2405f8a2c077f20f205170ae4dfb1c1177fc" "20261216213640.935":
+  entity control at 1( 0) + 0 on 1780;
+  architecture controlarch of control at 27( 671) + 0 on 1781;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "SignExtend.vhd" "c5f3a81900c2bb2e2cbfaf537c6b4179ae0d8987" "20261216213641.833":
+  entity signextend at 1( 0) + 0 on 1793;
+  architecture signextendarch of signextend at 11( 202) + 0 on 1794;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "RegisterFile.vhd" "8e9d67c0037e36a222c5349fa67cfed0a1ea96f2" "20261216213641.565":
+  entity registerfile at 1( 0) + 0 on 1789;
+  architecture register_file_arch of registerfile at 19( 544) + 0 on 1790;
+file "H:\Logic Design and Computer Organization Major Task\VHDL Files\" "SignExtend_tb.vhd" "11c04d3f20929a4284bbbe4de2b967ec74712711" "20261215180654.384":
+  entity signextend_tb at 1( 0) + 0 on 407;
+  architecture tb_arch of signextend_tb at 7( 94) + 0 on 408;
+file "H:\Logic Design and Computer Organization Major Task\VHDL Files\" "Control_tb.vhd" "2d021d53b5b09ecba9b33f7b9370cabb860241b1" "20261215180653.780":
+  entity control_tb at 1( 0) + 0 on 384;
+  architecture tb_arch of control_tb at 7( 89) + 0 on 385;
+file "H:\Logic Design and Computer Organization Major Task\VHDL Files\" "alu_tb.vhd" "979f06f09721b663816baca5d7f82d9fa6e4e69f" "20261215180653.707":
+  entity alu_tb at 1( 0) + 0 on 380;
+  architecture behaviour of alu_tb at 7( 80) + 0 on 381;
+file "H:\Logic Design and Computer Organization Major Task\VHDL Files\" "RegisterFile_tb.vhd" "b9b9cb59a91503911939af6ae2014d2850d1ed5d" "20261215180654.213":
+  entity registerfile_tb at 1( 0) + 0 on 399;
+  architecture behaviour of registerfile_tb at 7( 98) + 0 on 400;
+file "H:\Logic Design and Computer Organization Major Task\VHDL Files\" "ShiftLeft2_tb.vhd" "e2aba7bacc2926d54856dcc629b8e5f590905fe1" "20261215190114.487":
+  entity shiftleft2_tb at 1( 0) + 0 on 799;
+  architecture sim of shiftleft2_tb at 7( 94) + 0 on 800;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "alu.vhd" "0baf9741f0e04e6d3024f4ee95d1d84f508b5a86" "20261216213640.699":
+  entity alu at 1( 0) + 0 on 1776;
+  architecture alu_arch of alu at 15( 354) + 0 on 1777;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "ShiftLeft2.vhd" "8b717729d50613389da81e9eb335a9ee873eb8b7" "20261216213641.689":
+  entity shiftleft2 at 1( 0) + 0 on 1791;
+  architecture shiftarch of shiftleft2 at 16( 323) + 0 on 1792;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "Alu_Control.vhd" "00f5f45b34aa57785d5a25d8b3f90a44a8e992cc" "20261216213640.820":
+  entity alu_control at 1( 0) + 0 on 1778;
+  architecture hadidigger of alu_control at 12( 265) + 4 on 1779;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "CPUPackage.vhd" "cf9b28f96ec163e0bd969c92c4087706fb73e6cb" "20261216213641.064":
+  package cpupackage at 1( 0) + 0 on 1782;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "DataPath.vhd" "30eaf89f0a54b418c015cf773b28602506024503" "20261216213641.977":
+  entity datapath at 1( 0) + 0 on 1795;
+  architecture datapath_arch of datapath at 18( 544) + 0 on 1796;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "PC.vhd" "34cd08a3156335a77fded80fcfdc2f2c10c6f4b6" "20261216213641.441":
+  entity pc at 4( 145) + 0 on 1787;
+  architecture behavioral of pc at 17( 588) + 0 on 1788;
+file "E:\ASU\FALL2026\Logic_design_and_co\PROJECT\Final\VHDL Files\" "datapath_tb.vhd" "bb9827d4b8ed2f8fda6ae03bad59153b41017bba" "20261216213640.239":
+  entity datapath_tb at 1( 0) + 0 on 1774;
+  architecture behaviour of datapath_tb at 7( 90) + 0 on 1775;

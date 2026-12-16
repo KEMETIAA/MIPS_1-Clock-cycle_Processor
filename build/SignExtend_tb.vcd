@@ -1,0 +1,37 @@
+$date
+  Tue Dec 15 16:50:29 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module signextend_tb $end
+$var reg 16 ! a[15:0] $end
+$var reg 32 " b[31:0] $end
+$scope module uut $end
+$var reg 16 # a[15:0] $end
+$var reg 32 $ b[31:0] $end
+$var reg 32 % c[31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b1000000011011100 !
+b00010001000100011000000011011100 "
+b1000000011011100 #
+b00010001000100011000000011011100 $
+b00010001000100011000000011011100 %
+#100000000
+b0010011001111110 !
+b00000000000000000010011001111110 "
+b0010011001111110 #
+b00000000000000000010011001111110 $
+b00000000000000000010011001111110 %

@@ -1,0 +1,1774 @@
+{
+  "creator": "Yosys 0.70+201 (git sha1 0ad867ab5, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)",
+  "modules": {
+    "Control": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "build\\Control_synth.v:1.1-195.10"
+      },
+      "ports": {
+        "instruction": {
+          "direction": "input",
+          "bits": [ 2, 3, 4, 5, 6, 7 ]
+        },
+        "funct": {
+          "direction": "input",
+          "bits": [ 8, 9, 10, 11, 12, 13 ]
+        },
+        "RegDst": {
+          "direction": "output",
+          "bits": [ 14 ]
+        },
+        "Jump": {
+          "direction": "output",
+          "bits": [ 15 ]
+        },
+        "Branch": {
+          "direction": "output",
+          "bits": [ 16 ]
+        },
+        "MemRead": {
+          "direction": "output",
+          "bits": [ 17 ]
+        },
+        "MemtoReg": {
+          "direction": "output",
+          "bits": [ 18 ]
+        },
+        "ALUOp": {
+          "direction": "output",
+          "bits": [ 19, 20 ]
+        },
+        "MemWrite": {
+          "direction": "output",
+          "bits": [ 21 ]
+        },
+        "ALUSrc": {
+          "direction": "output",
+          "bits": [ 22 ]
+        },
+        "RegWrite": {
+          "direction": "output",
+          "bits": [ 23 ]
+        },
+        "LWR": {
+          "direction": "output",
+          "bits": [ 24 ]
+        },
+        "bg": {
+          "direction": "output",
+          "bits": [ 25 ]
+        },
+        "orequal": {
+          "direction": "output",
+          "bits": [ 26 ]
+        },
+        "bspecial": {
+          "direction": "output",
+          "bits": [ 27 ]
+        },
+        "JM": {
+          "direction": "output",
+          "bits": [ 28 ]
+        },
+        "JAL": {
+          "direction": "output",
+          "bits": [ 29 ]
+        },
+        "JR": {
+          "direction": "output",
+          "bits": [ 30 ]
+        }
+      },
+      "cells": {
+        "$build\\Control_synth.v:100$ternary$6": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:100.16-100.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 31 ],
+            "Y": [ 32 ]
+          }
+        },
+        "$build\\Control_synth.v:102$ternary$7": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:102.16-102.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 31 ],
+            "Y": [ 33 ]
+          }
+        },
+        "$build\\Control_synth.v:104$ternary$8": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:104.16-104.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 31 ],
+            "Y": [ 34 ]
+          }
+        },
+        "$build\\Control_synth.v:106$ternary$9": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:106.16-106.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 35 ],
+            "B": [ "1" ],
+            "S": [ 31 ],
+            "Y": [ 36 ]
+          }
+        },
+        "$build\\Control_synth.v:108$eq$10": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:108.16-108.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "1", "1", "0", "0", "1" ],
+            "Y": [ 37 ]
+          }
+        },
+        "$build\\Control_synth.v:110$ternary$11": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:110.16-110.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32 ],
+            "B": [ "1" ],
+            "S": [ 37 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$build\\Control_synth.v:112$ternary$12": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:112.16-112.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 33 ],
+            "B": [ "1" ],
+            "S": [ 37 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$build\\Control_synth.v:114$ternary$13": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:114.16-114.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34 ],
+            "B": [ "1" ],
+            "S": [ 37 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$build\\Control_synth.v:116$ternary$14": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:116.16-116.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 36 ],
+            "B": [ "1" ],
+            "S": [ 37 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$build\\Control_synth.v:118$ternary$15": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:118.16-118.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 37 ],
+            "Y": [ 24 ]
+          }
+        },
+        "$build\\Control_synth.v:120$eq$16": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:120.16-120.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "1", "0", "1", "0", "1" ],
+            "Y": [ 39 ]
+          }
+        },
+        "$build\\Control_synth.v:122$ternary$17": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:122.16-122.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 39 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$build\\Control_synth.v:124$ternary$18": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:124.16-124.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 38 ],
+            "B": [ "1" ],
+            "S": [ 39 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$build\\Control_synth.v:126$eq$19": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:126.16-126.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "1", "0", "0", "0", "0" ],
+            "Y": [ 40 ]
+          }
+        },
+        "$build\\Control_synth.v:128$ternary$20": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:128.16-128.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 40 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$build\\Control_synth.v:130$eq$21": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:130.16-130.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "0", "1", "0", "0", "0" ],
+            "Y": [ 41 ]
+          }
+        },
+        "$build\\Control_synth.v:132$ternary$22": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:132.16-132.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 41 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$build\\Control_synth.v:134$ternary$23": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:134.16-134.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 43, 44 ],
+            "B": [ "1", "0" ],
+            "S": [ 41 ],
+            "Y": [ 45, 46 ]
+          }
+        },
+        "$build\\Control_synth.v:136$eq$24": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:136.16-136.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "0", "0", "0", "0", "1" ],
+            "Y": [ 47 ]
+          }
+        },
+        "$build\\Control_synth.v:138$ternary$25": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:138.16-138.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42 ],
+            "B": [ "1" ],
+            "S": [ 47 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$build\\Control_synth.v:140$ternary$26": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:140.16-140.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45, 46 ],
+            "B": [ "1", "0" ],
+            "S": [ 47 ],
+            "Y": [ 49, 50 ]
+          }
+        },
+        "$build\\Control_synth.v:142$ternary$27": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:142.16-142.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 47 ],
+            "Y": [ 51 ]
+          }
+        },
+        "$build\\Control_synth.v:144$ternary$28": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:144.16-144.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 47 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$build\\Control_synth.v:146$eq$29": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:146.16-146.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "0", "0", "0", "0", "1" ],
+            "Y": [ 53 ]
+          }
+        },
+        "$build\\Control_synth.v:148$ternary$30": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:148.17-148.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 48 ],
+            "B": [ "1" ],
+            "S": [ 53 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$build\\Control_synth.v:150$ternary$31": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:150.17-150.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 50 ],
+            "B": [ "1", "0" ],
+            "S": [ 53 ],
+            "Y": [ 55, 56 ]
+          }
+        },
+        "$build\\Control_synth.v:152$ternary$32": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:152.17-152.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 53 ],
+            "Y": [ 57 ]
+          }
+        },
+        "$build\\Control_synth.v:154$ternary$33": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:154.17-154.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 52 ],
+            "B": [ "1" ],
+            "S": [ 53 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$build\\Control_synth.v:156$eq$34": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:156.17-156.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "0", "0", "1", "0", "1" ],
+            "Y": [ 59 ]
+          }
+        },
+        "$build\\Control_synth.v:158$ternary$35": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:158.17-158.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 54 ],
+            "B": [ "1" ],
+            "S": [ 59 ],
+            "Y": [ 60 ]
+          }
+        },
+        "$build\\Control_synth.v:160$ternary$36": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:160.17-160.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55, 56 ],
+            "B": [ "1", "0" ],
+            "S": [ 59 ],
+            "Y": [ 61, 62 ]
+          }
+        },
+        "$build\\Control_synth.v:162$ternary$37": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:162.17-162.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57 ],
+            "B": [ "1" ],
+            "S": [ 59 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$build\\Control_synth.v:164$ternary$38": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:164.17-164.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ "1" ],
+            "S": [ 59 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$build\\Control_synth.v:166$ternary$39": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:166.17-166.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58 ],
+            "B": [ "1" ],
+            "S": [ 59 ],
+            "Y": [ 63 ]
+          }
+        },
+        "$build\\Control_synth.v:168$eq$40": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:168.17-168.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "0", "0", "1", "0", "1" ],
+            "Y": [ 64 ]
+          }
+        },
+        "$build\\Control_synth.v:170$ternary$41": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:170.17-170.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60 ],
+            "B": [ "1" ],
+            "S": [ 64 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$build\\Control_synth.v:172$ternary$42": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:172.17-172.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62 ],
+            "B": [ "1", "0" ],
+            "S": [ 64 ],
+            "Y": [ 19, 20 ]
+          }
+        },
+        "$build\\Control_synth.v:174$ternary$43": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:174.17-174.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 63 ],
+            "B": [ "1" ],
+            "S": [ 64 ],
+            "Y": [ 27 ]
+          }
+        },
+        "$build\\Control_synth.v:176$eq$44": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:176.17-176.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "0", "0", "0", "0", "0" ],
+            "Y": [ 65 ]
+          }
+        },
+        "$build\\Control_synth.v:178$ternary$45": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:178.17-178.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 65 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$build\\Control_synth.v:180$eq$46": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:180.17-180.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "0", "0", "1", "1", "1", "0" ],
+            "Y": [ 67 ]
+          }
+        },
+        "$build\\Control_synth.v:182$ternary$47": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:182.17-182.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 66 ],
+            "B": [ "1" ],
+            "S": [ 67 ],
+            "Y": [ 28 ]
+          }
+        },
+        "$build\\Control_synth.v:184$ternary$48": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:184.17-184.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 67 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$build\\Control_synth.v:186$eq$49": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:186.17-186.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$build\\Control_synth.v:188$eq$50": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:188.17-188.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 9, 10, 11, 12, 13 ],
+            "B": [ "1", "0", "0", "1", "0", "0" ],
+            "Y": [ 70 ]
+          }
+        },
+        "$build\\Control_synth.v:190$and$51": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:190.17-190.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 70 ],
+            "B": [ 69 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$build\\Control_synth.v:192$ternary$52": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:192.17-192.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 68 ],
+            "B": [ "1" ],
+            "S": [ 71 ],
+            "Y": [ 29 ]
+          }
+        },
+        "$build\\Control_synth.v:194$ternary$53": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:194.17-194.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 71 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$build\\Control_synth.v:90$eq$1": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:90.16-90.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$build\\Control_synth.v:92$ternary$2": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:92.16-92.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 72 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$build\\Control_synth.v:94$ternary$3": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:94.16-94.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0" ],
+            "B": [ "0", "1" ],
+            "S": [ 72 ],
+            "Y": [ 43, 44 ]
+          }
+        },
+        "$build\\Control_synth.v:96$ternary$4": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:96.16-96.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 72 ],
+            "Y": [ 35 ]
+          }
+        },
+        "$build\\Control_synth.v:98$eq$5": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000110",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000110",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "build\\Control_synth.v:98.16-98.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4, 5, 6, 7 ],
+            "B": [ "1", "1", "0", "0", "0", "1" ],
+            "Y": [ 31 ]
+          }
+        }
+      },
+      "netnames": {
+        "ALUOp": {
+          "hide_name": 0,
+          "bits": [ 19, 20 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:9.17-9.22"
+          }
+        },
+        "ALUSrc": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:11.11-11.17"
+          }
+        },
+        "Branch": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:6.11-6.17"
+          }
+        },
+        "JAL": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:18.11-18.14"
+          }
+        },
+        "JM": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:17.11-17.13"
+          }
+        },
+        "JR": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:19.11-19.13"
+          }
+        },
+        "Jump": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:5.11-5.15"
+          }
+        },
+        "LWR": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:13.11-13.14"
+          }
+        },
+        "MemRead": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:7.11-7.18"
+          }
+        },
+        "MemWrite": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:10.11-10.19"
+          }
+        },
+        "MemtoReg": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:8.11-8.19"
+          }
+        },
+        "RegDst": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:4.11-4.17"
+          }
+        },
+        "RegWrite": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:12.11-12.19"
+          }
+        },
+        "bg": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:14.11-14.13"
+          }
+        },
+        "bspecial": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:16.11-16.19"
+          }
+        },
+        "funct": {
+          "hide_name": 0,
+          "bits": [ 8, 9, 10, 11, 12, 13 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:3.17-3.22"
+          }
+        },
+        "instruction": {
+          "hide_name": 0,
+          "bits": [ 2, 3, 4, 5, 6, 7 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:2.17-2.28"
+          }
+        },
+        "n101": {
+          "hide_name": 0,
+          "bits": [ 54 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:49.8-49.12"
+          }
+        },
+        "n103": {
+          "hide_name": 0,
+          "bits": [ 55, 56 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:50.14-50.18"
+          }
+        },
+        "n106": {
+          "hide_name": 0,
+          "bits": [ 57 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:51.8-51.12"
+          }
+        },
+        "n109": {
+          "hide_name": 0,
+          "bits": [ 58 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:52.8-52.12"
+          }
+        },
+        "n111": {
+          "hide_name": 0,
+          "bits": [ 59 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:53.8-53.12"
+          }
+        },
+        "n113": {
+          "hide_name": 0,
+          "bits": [ 60 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:54.8-54.12"
+          }
+        },
+        "n115": {
+          "hide_name": 0,
+          "bits": [ 61, 62 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:55.14-55.18"
+          }
+        },
+        "n117": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:56.8-56.12"
+          }
+        },
+        "n119": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:57.8-57.12"
+          }
+        },
+        "n121": {
+          "hide_name": 0,
+          "bits": [ 63 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:58.8-58.12"
+          }
+        },
+        "n123": {
+          "hide_name": 0,
+          "bits": [ 64 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:59.8-59.12"
+          }
+        },
+        "n125": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:60.8-60.12"
+          }
+        },
+        "n127": {
+          "hide_name": 0,
+          "bits": [ 19, 20 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:61.14-61.18"
+          }
+        },
+        "n129": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:62.8-62.12"
+          }
+        },
+        "n131": {
+          "hide_name": 0,
+          "bits": [ 65 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:63.8-63.12"
+          }
+        },
+        "n134": {
+          "hide_name": 0,
+          "bits": [ 66 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:64.8-64.12"
+          }
+        },
+        "n137": {
+          "hide_name": 0,
+          "bits": [ 67 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:65.8-65.12"
+          }
+        },
+        "n139": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:66.8-66.12"
+          }
+        },
+        "n142": {
+          "hide_name": 0,
+          "bits": [ 68 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:67.8-67.12"
+          }
+        },
+        "n145": {
+          "hide_name": 0,
+          "bits": [ 69 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:68.8-68.12"
+          }
+        },
+        "n147": {
+          "hide_name": 0,
+          "bits": [ 70 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:69.8-69.12"
+          }
+        },
+        "n148": {
+          "hide_name": 0,
+          "bits": [ 71 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:70.8-70.12"
+          }
+        },
+        "n150": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:71.8-71.12"
+          }
+        },
+        "n153": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:72.8-72.12"
+          }
+        },
+        "n19": {
+          "hide_name": 0,
+          "bits": [ 72 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:20.8-20.11"
+          }
+        },
+        "n22": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:21.8-21.11"
+          }
+        },
+        "n26": {
+          "hide_name": 0,
+          "bits": [ 43, 44 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:22.14-22.17"
+          }
+        },
+        "n30": {
+          "hide_name": 0,
+          "bits": [ 35 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:23.8-23.11"
+          }
+        },
+        "n33": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:24.8-24.11"
+          }
+        },
+        "n36": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:25.8-25.11"
+          }
+        },
+        "n40": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:26.8-26.11"
+          }
+        },
+        "n44": {
+          "hide_name": 0,
+          "bits": [ 34 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:27.8-27.11"
+          }
+        },
+        "n47": {
+          "hide_name": 0,
+          "bits": [ 36 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:28.8-28.11"
+          }
+        },
+        "n49": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:29.8-29.11"
+          }
+        },
+        "n51": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:30.8-30.11"
+          }
+        },
+        "n53": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:31.8-31.11"
+          }
+        },
+        "n55": {
+          "hide_name": 0,
+          "bits": [ 38 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:32.8-32.11"
+          }
+        },
+        "n57": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:33.8-33.11"
+          }
+        },
+        "n60": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:34.8-34.11"
+          }
+        },
+        "n63": {
+          "hide_name": 0,
+          "bits": [ 39 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:35.8-35.11"
+          }
+        },
+        "n66": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:36.8-36.11"
+          }
+        },
+        "n69": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:37.8-37.11"
+          }
+        },
+        "n71": {
+          "hide_name": 0,
+          "bits": [ 40 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:38.8-38.11"
+          }
+        },
+        "n74": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:39.8-39.11"
+          }
+        },
+        "n77": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:40.8-40.11"
+          }
+        },
+        "n80": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:41.8-41.11"
+          }
+        },
+        "n83": {
+          "hide_name": 0,
+          "bits": [ 45, 46 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:42.14-42.17"
+          }
+        },
+        "n85": {
+          "hide_name": 0,
+          "bits": [ 47 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:43.8-43.11"
+          }
+        },
+        "n87": {
+          "hide_name": 0,
+          "bits": [ 48 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:44.8-44.11"
+          }
+        },
+        "n89": {
+          "hide_name": 0,
+          "bits": [ 49, 50 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:45.14-45.17"
+          }
+        },
+        "n92": {
+          "hide_name": 0,
+          "bits": [ 51 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:46.8-46.11"
+          }
+        },
+        "n96": {
+          "hide_name": 0,
+          "bits": [ 52 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:47.8-47.11"
+          }
+        },
+        "n99": {
+          "hide_name": 0,
+          "bits": [ 53 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:48.8-48.11"
+          }
+        },
+        "orequal": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "build\\Control_synth.v:15.11-15.18"
+          }
+        }
+      }
+    }
+  }
+}

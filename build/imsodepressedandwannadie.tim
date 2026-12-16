@@ -1,0 +1,902 @@
+Timing Analyzer Settings
+     Time_Scale:        1.000000E-15
+     Time_Per_Division: 1.900000E+08
+     NumberDivisions:   10
+     Start_Time:        0.0
+     End_Time:          1900000000.0
+Digital_Signal
+     Position:          1
+     Height:            24
+     Space_Above:       24
+     Name:              clk
+     Start_State:       0
+     Number_Edges:      35
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 1
+          Edge:               200000000.0 0
+          Edge:               250000000.0 1
+          Edge:               300000000.0 0
+          Edge:               350000000.0 1
+          Edge:               400000000.0 0
+          Edge:               450000000.0 1
+          Edge:               500000000.0 0
+          Edge:               550000000.0 1
+          Edge:               600000000.0 0
+          Edge:               650000000.0 1
+          Edge:               700000000.0 0
+          Edge:               750000000.0 1
+          Edge:               800000000.0 0
+          Edge:               850000000.0 1
+          Edge:               900000000.0 0
+          Edge:               950000000.0 1
+          Edge:               1000000000.0 0
+          Edge:               1050000000.0 1
+          Edge:               1100000000.0 0
+          Edge:               1150000000.0 1
+          Edge:               1200000000.0 0
+          Edge:               1250000000.0 1
+          Edge:               1300000000.0 0
+          Edge:               1350000000.0 1
+          Edge:               1400000000.0 0
+          Edge:               1450000000.0 1
+          Edge:               1500000000.0 0
+          Edge:               1550000000.0 1
+          Edge:               1600000000.0 0
+          Edge:               1650000000.0 1
+          Edge:               1700000000.0 0
+          Edge:               1750000000.0 1
+          Edge:               1800000000.0 0
+          Edge:               1850000000.0 1
+Digital_Signal
+     Position:          2
+     Height:            24
+     Space_Above:       24
+     Name:              reset
+     Start_State:       1
+     Number_Edges:      1
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               100000000.0 0
+Digital_Bus
+     Position:          3
+     Height:            24
+     Space_Above:       24
+     Name:              pc_out[31:0]
+     Start_State:       00000000
+     State_Format:      Hex
+     Number_Edges:      18
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 00000004
+          Edge:               250000000.0 00000008
+          Edge:               350000000.0 0000000C
+          Edge:               450000000.0 00000010
+          Edge:               550000000.0 00000014
+          Edge:               650000000.0 00000018
+          Edge:               750000000.0 0000001C
+          Edge:               850000000.0 00000020
+          Edge:               950000000.0 00000024
+          Edge:               1050000000.0 00000028
+          Edge:               1150000000.0 0000002C
+          Edge:               1250000000.0 00000030
+          Edge:               1350000000.0 00000034
+          Edge:               1450000000.0 00000038
+          Edge:               1550000000.0 0000003C
+          Edge:               1650000000.0 00000044
+          Edge:               1750000000.0 00000048
+          Edge:               1850000000.0 0000004C
+Digital_Bus
+     Position:          4
+     Height:            24
+     Space_Above:       24
+     Name:              pc_in[31:0]
+     Start_State:       00000004
+     State_Format:      Hex
+     Number_Edges:      18
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 00000008
+          Edge:               250000000.0 0000000C
+          Edge:               350000000.0 00000010
+          Edge:               450000000.0 00000014
+          Edge:               550000000.0 00000018
+          Edge:               650000000.0 0000001C
+          Edge:               750000000.0 00000020
+          Edge:               850000000.0 00000024
+          Edge:               950000000.0 00000028
+          Edge:               1050000000.0 0000002C
+          Edge:               1150000000.0 00000030
+          Edge:               1250000000.0 00000034
+          Edge:               1350000000.0 00000038
+          Edge:               1450000000.0 0000003C
+          Edge:               1550000000.0 00000044
+          Edge:               1650000000.0 00000048
+          Edge:               1750000000.0 0000004C
+          Edge:               1850000000.0 00000050
+Digital_Bus
+     Position:          5
+     Height:            24
+     Space_Above:       24
+     Name:              nextpc[31:0]
+     Start_State:       00000004
+     State_Format:      Hex
+     Number_Edges:      18
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 00000008
+          Edge:               250000000.0 0000000C
+          Edge:               350000000.0 00000010
+          Edge:               450000000.0 00000014
+          Edge:               550000000.0 00000018
+          Edge:               650000000.0 0000001C
+          Edge:               750000000.0 00000020
+          Edge:               850000000.0 00000024
+          Edge:               950000000.0 00000028
+          Edge:               1050000000.0 0000002C
+          Edge:               1150000000.0 00000030
+          Edge:               1250000000.0 00000034
+          Edge:               1350000000.0 00000038
+          Edge:               1450000000.0 0000003C
+          Edge:               1550000000.0 00000040
+          Edge:               1650000000.0 00000048
+          Edge:               1750000000.0 0000004C
+          Edge:               1850000000.0 00000050
+Digital_Bus
+     Position:          6
+     Height:            24
+     Space_Above:       24
+     Name:              instr[31:0]
+     Start_State:       20020005
+     State_Format:      Hex
+     Number_Edges:      17
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 2003000C
+          Edge:               250000000.0 2067FFF7
+          Edge:               350000000.0 00E22025
+          Edge:               450000000.0 00642824
+          Edge:               550000000.0 00A42820
+          Edge:               650000000.0 10A7000A
+          Edge:               750000000.0 0064202A
+          Edge:               850000000.0 10800001
+          Edge:               950000000.0 20050000
+          Edge:               1050000000.0 00E2202A
+          Edge:               1150000000.0 00853820
+          Edge:               1250000000.0 00E23822
+          Edge:               1350000000.0 AC670044
+          Edge:               1450000000.0 8C020050
+          Edge:               1550000000.0 08000011
+          Edge:               1650000000.0 AC020054
+          Edge:               1750000000.0 00000000
+Digital_Bus
+     Position:          7
+     Height:            24
+     Space_Above:       24
+     Name:              funct[5:0]
+     Start_State:       05
+     State_Format:      Hex
+     Number_Edges:      17
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 0C
+          Edge:               250000000.0 37
+          Edge:               350000000.0 25
+          Edge:               450000000.0 24
+          Edge:               550000000.0 20
+          Edge:               650000000.0 0A
+          Edge:               750000000.0 2A
+          Edge:               850000000.0 01
+          Edge:               950000000.0 00
+          Edge:               1050000000.0 2A
+          Edge:               1150000000.0 20
+          Edge:               1250000000.0 22
+          Edge:               1350000000.0 04
+          Edge:               1450000000.0 10
+          Edge:               1550000000.0 11
+          Edge:               1650000000.0 14
+          Edge:               1750000000.0 00
+Digital_Bus
+     Position:          8
+     Height:            24
+     Space_Above:       24
+     Name:              instruction[5:0]
+     Start_State:       08
+     State_Format:      Hex
+     Number_Edges:      11
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               350000000.0 00
+          Edge:               650000000.0 04
+          Edge:               750000000.0 00
+          Edge:               850000000.0 04
+          Edge:               950000000.0 08
+          Edge:               1050000000.0 00
+          Edge:               1350000000.0 2B
+          Edge:               1450000000.0 23
+          Edge:               1550000000.0 02
+          Edge:               1650000000.0 2B
+          Edge:               1750000000.0 00
+Digital_Signal
+     Position:          9
+     Height:            24
+     Space_Above:       24
+     Name:              jr
+     Start_State:       0
+     Number_Edges:      0
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+Digital_Signal
+     Position:          10
+     Height:            24
+     Space_Above:       24
+     Name:              jal
+     Start_State:       0
+     Number_Edges:      0
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+Digital_Signal
+     Position:          11
+     Height:            24
+     Space_Above:       24
+     Name:              jm
+     Start_State:       0
+     Number_Edges:      0
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+Digital_Signal
+     Position:          12
+     Height:            24
+     Space_Above:       24
+     Name:              bspecial
+     Start_State:       0
+     Number_Edges:      0
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+Digital_Signal
+     Position:          13
+     Height:            24
+     Space_Above:       24
+     Name:              orequal
+     Start_State:       0
+     Number_Edges:      0
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+Digital_Signal
+     Position:          14
+     Height:            24
+     Space_Above:       24
+     Name:              bg
+     Start_State:       0
+     Number_Edges:      0
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+Digital_Signal
+     Position:          15
+     Height:            24
+     Space_Above:       24
+     Name:              lwr
+     Start_State:       0
+     Number_Edges:      0
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+Digital_Signal
+     Position:          16
+     Height:            24
+     Space_Above:       24
+     Name:              regwrite
+     Start_State:       1
+     Number_Edges:      8
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               650000000.0 0
+          Edge:               750000000.0 1
+          Edge:               850000000.0 0
+          Edge:               950000000.0 1
+          Edge:               1350000000.0 0
+          Edge:               1450000000.0 1
+          Edge:               1550000000.0 0
+          Edge:               1750000000.0 1
+Digital_Signal
+     Position:          17
+     Height:            24
+     Space_Above:       24
+     Name:              alusrc
+     Start_State:       1
+     Number_Edges:      7
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               350000000.0 0
+          Edge:               950000000.0 1
+          Edge:               1050000000.0 0
+          Edge:               1350000000.0 1
+          Edge:               1550000000.0 0
+          Edge:               1650000000.0 1
+          Edge:               1750000000.0 0
+Digital_Signal
+     Position:          18
+     Height:            24
+     Space_Above:       24
+     Name:              memwrite
+     Start_State:       0
+     Number_Edges:      4
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               1350000000.0 1
+          Edge:               1450000000.0 0
+          Edge:               1650000000.0 1
+          Edge:               1750000000.0 0
+Digital_Signal
+     Position:          19
+     Height:            24
+     Space_Above:       24
+     Name:              memtoreg
+     Start_State:       0
+     Number_Edges:      2
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               1450000000.0 1
+          Edge:               1550000000.0 0
+Digital_Signal
+     Position:          20
+     Height:            24
+     Space_Above:       24
+     Name:              memread
+     Start_State:       0
+     Number_Edges:      2
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               1450000000.0 1
+          Edge:               1550000000.0 0
+Digital_Signal
+     Position:          21
+     Height:            24
+     Space_Above:       24
+     Name:              branch
+     Start_State:       0
+     Number_Edges:      4
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               650000000.0 1
+          Edge:               750000000.0 0
+          Edge:               850000000.0 1
+          Edge:               950000000.0 0
+Digital_Signal
+     Position:          22
+     Height:            24
+     Space_Above:       24
+     Name:              jump
+     Start_State:       0
+     Number_Edges:      2
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               1550000000.0 1
+          Edge:               1650000000.0 0
+Digital_Signal
+     Position:          23
+     Height:            24
+     Space_Above:       24
+     Name:              regdst
+     Start_State:       0
+     Number_Edges:      7
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               350000000.0 1
+          Edge:               650000000.0 0
+          Edge:               750000000.0 1
+          Edge:               850000000.0 0
+          Edge:               1050000000.0 1
+          Edge:               1350000000.0 0
+          Edge:               1750000000.0 1
+Digital_Bus
+     Position:          24
+     Height:            24
+     Space_Above:       24
+     Name:              aluop[1:0]
+     Start_State:       00
+     State_Format:      Bin
+     Number_Edges:      8
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               350000000.0 10
+          Edge:               650000000.0 01
+          Edge:               750000000.0 10
+          Edge:               850000000.0 01
+          Edge:               950000000.0 00
+          Edge:               1050000000.0 10
+          Edge:               1350000000.0 00
+          Edge:               1750000000.0 10
+Digital_Bus
+     Position:          25
+     Height:            24
+     Space_Above:       24
+     Name:              write_sel[4:0]
+     Start_State:       02
+     State_Format:      Hex
+     Number_Edges:      14
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 03
+          Edge:               250000000.0 07
+          Edge:               350000000.0 04
+          Edge:               450000000.0 05
+          Edge:               650000000.0 07
+          Edge:               750000000.0 04
+          Edge:               850000000.0 00
+          Edge:               950000000.0 05
+          Edge:               1050000000.0 04
+          Edge:               1150000000.0 07
+          Edge:               1450000000.0 02
+          Edge:               1550000000.0 00
+          Edge:               1650000000.0 02
+          Edge:               1750000000.0 00
+Digital_Bus
+     Position:          26
+     Height:            24
+     Space_Above:       24
+     Name:              read_sel2[4:0]
+     Start_State:       02
+     State_Format:      Hex
+     Number_Edges:      16
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 03
+          Edge:               250000000.0 07
+          Edge:               350000000.0 02
+          Edge:               450000000.0 04
+          Edge:               650000000.0 07
+          Edge:               750000000.0 04
+          Edge:               850000000.0 00
+          Edge:               950000000.0 05
+          Edge:               1050000000.0 02
+          Edge:               1150000000.0 05
+          Edge:               1250000000.0 02
+          Edge:               1350000000.0 07
+          Edge:               1450000000.0 02
+          Edge:               1550000000.0 00
+          Edge:               1650000000.0 02
+          Edge:               1750000000.0 00
+Digital_Bus
+     Position:          27
+     Height:            24
+     Space_Above:       24
+     Name:              read_sel1[4:0]
+     Start_State:       00
+     State_Format:      Hex
+     Number_Edges:      12
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               250000000.0 03
+          Edge:               350000000.0 07
+          Edge:               450000000.0 03
+          Edge:               550000000.0 05
+          Edge:               750000000.0 03
+          Edge:               850000000.0 04
+          Edge:               950000000.0 00
+          Edge:               1050000000.0 07
+          Edge:               1150000000.0 04
+          Edge:               1250000000.0 07
+          Edge:               1350000000.0 03
+          Edge:               1450000000.0 00
+Digital_Signal
+     Position:          28
+     Height:            24
+     Space_Above:       24
+     Name:              write_ena
+     Start_State:       1
+     Number_Edges:      8
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               650000000.0 0
+          Edge:               750000000.0 1
+          Edge:               850000000.0 0
+          Edge:               950000000.0 1
+          Edge:               1350000000.0 0
+          Edge:               1450000000.0 1
+          Edge:               1550000000.0 0
+          Edge:               1750000000.0 1
+Digital_Bus
+     Position:          29
+     Height:            24
+     Space_Above:       24
+     Name:              registers[2][31:0]
+     Start_State:       X
+     State_Format:      Hex
+     Number_Edges:      2
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 00000005
+          Edge:               1550000000.0 FFFFFFFC
+Digital_Bus
+     Position:          30
+     Height:            24
+     Space_Above:       24
+     Name:              registers[3][31:0]
+     Start_State:       X
+     State_Format:      Hex
+     Number_Edges:      1
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               250000000.0 0000000C
+Digital_Bus
+     Position:          31
+     Height:            24
+     Space_Above:       24
+     Name:              registers[4][31:0]
+     Start_State:       X
+     State_Format:      Hex
+     Number_Edges:      3
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               450000000.0 00000007
+          Edge:               850000000.0 00000004
+          Edge:               1150000000.0 00000001
+Digital_Bus
+     Position:          32
+     Height:            24
+     Space_Above:       24
+     Name:              registers[5][31:0]
+     Start_State:       X
+     State_Format:      Hex
+     Number_Edges:      3
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               550000000.0 00000004
+          Edge:               650000000.0 0000000B
+          Edge:               1050000000.0 00000000
+Digital_Bus
+     Position:          33
+     Height:            24
+     Space_Above:       24
+     Name:              registers[7][31:0]
+     Start_State:       X
+     State_Format:      Hex
+     Number_Edges:      3
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               350000000.0 00000003
+          Edge:               1250000000.0 00000001
+          Edge:               1350000000.0 FFFFFFFC
+Digital_Bus
+     Position:          34
+     Height:            24
+     Space_Above:       24
+     Name:              registers[31][31:0]
+     Start_State:       X
+     State_Format:      Bin
+     Number_Edges:      0
+     Rise_Time:         10.0
+     Fall_Time:         10.0
+Digital_Bus
+     Position:          35
+     Height:            24
+     Space_Above:       24
+     Name:              immediate[31:0]
+     Start_State:       00000005
+     State_Format:      Hex
+     Number_Edges:      17
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 0000000C
+          Edge:               250000000.0 FFFFFFF7
+          Edge:               350000000.0 00002025
+          Edge:               450000000.0 00002824
+          Edge:               550000000.0 00002820
+          Edge:               650000000.0 0000000A
+          Edge:               750000000.0 0000202A
+          Edge:               850000000.0 00000001
+          Edge:               950000000.0 00000000
+          Edge:               1050000000.0 0000202A
+          Edge:               1150000000.0 00003820
+          Edge:               1250000000.0 00003822
+          Edge:               1350000000.0 00000044
+          Edge:               1450000000.0 00000050
+          Edge:               1550000000.0 00000011
+          Edge:               1650000000.0 00000054
+          Edge:               1750000000.0 00000000
+Digital_Bus
+     Position:          36
+     Height:            24
+     Space_Above:       24
+     Name:              regwritedata[31:0]
+     Start_State:       00000005
+     State_Format:      Hex
+     Number_Edges:      16
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 0000000C
+          Edge:               250000000.0 00000003
+          Edge:               350000000.0 00000007
+          Edge:               450000000.0 00000004
+          Edge:               550000000.0 0000000B
+          Edge:               650000000.0 00000008
+          Edge:               750000000.0 00000004
+          Edge:               950000000.0 00000000
+          Edge:               1050000000.0 00000001
+          Edge:               1250000000.0 FFFFFFFC
+          Edge:               1350000000.0 00000050
+          Edge:               1450000000.0 00000000
+          Edge:               1500000000.0 FFFFFFFC
+          Edge:               1550000000.0 00000000
+          Edge:               1650000000.0 00000054
+          Edge:               1750000000.0 00000000
+Digital_Bus
+     Position:          37
+     Height:            24
+     Space_Above:       24
+     Name:              read_data1[31:0]
+     Start_State:       00000000
+     State_Format:      Hex
+     Number_Edges:      12
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               250000000.0 0000000C
+          Edge:               350000000.0 00000003
+          Edge:               450000000.0 0000000C
+          Edge:               550000000.0 00000004
+          Edge:               650000000.0 0000000B
+          Edge:               750000000.0 0000000C
+          Edge:               850000000.0 00000004
+          Edge:               950000000.0 00000000
+          Edge:               1050000000.0 00000003
+          Edge:               1150000000.0 00000001
+          Edge:               1350000000.0 0000000C
+          Edge:               1450000000.0 00000000
+Digital_Bus
+     Position:          38
+     Height:            24
+     Space_Above:       24
+     Name:              read_data2[31:0]
+     Start_State:       00000000
+     State_Format:      Hex
+     Number_Edges:      14
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               350000000.0 00000005
+          Edge:               450000000.0 00000007
+          Edge:               650000000.0 00000003
+          Edge:               750000000.0 00000007
+          Edge:               850000000.0 00000000
+          Edge:               950000000.0 0000000B
+          Edge:               1050000000.0 00000005
+          Edge:               1150000000.0 00000000
+          Edge:               1250000000.0 00000005
+          Edge:               1350000000.0 FFFFFFFC
+          Edge:               1450000000.0 00000005
+          Edge:               1550000000.0 00000000
+          Edge:               1650000000.0 FFFFFFFC
+          Edge:               1750000000.0 00000000
+Digital_Bus
+     Position:          39
+     Height:            24
+     Space_Above:       24
+     Name:              alu_b[31:0]
+     Start_State:       00000005
+     State_Format:      Hex
+     Number_Edges:      15
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 0000000C
+          Edge:               250000000.0 FFFFFFF7
+          Edge:               350000000.0 00000005
+          Edge:               450000000.0 00000007
+          Edge:               650000000.0 00000003
+          Edge:               750000000.0 00000007
+          Edge:               850000000.0 00000000
+          Edge:               1050000000.0 00000005
+          Edge:               1150000000.0 00000000
+          Edge:               1250000000.0 00000005
+          Edge:               1350000000.0 00000044
+          Edge:               1450000000.0 00000050
+          Edge:               1550000000.0 00000000
+          Edge:               1650000000.0 00000054
+          Edge:               1750000000.0 00000000
+Digital_Bus
+     Position:          40
+     Height:            24
+     Space_Above:       24
+     Name:              aluoperation[3:0]
+     Start_State:       2
+     State_Format:      Hex
+     Number_Edges:      12
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               350000000.0 1
+          Edge:               450000000.0 0
+          Edge:               550000000.0 2
+          Edge:               650000000.0 6
+          Edge:               750000000.0 0
+          Edge:               850000000.0 6
+          Edge:               950000000.0 2
+          Edge:               1050000000.0 0
+          Edge:               1150000000.0 2
+          Edge:               1250000000.0 6
+          Edge:               1350000000.0 2
+          Edge:               1750000000.0 0
+Digital_Bus
+     Position:          41
+     Height:            24
+     Space_Above:       24
+     Name:              alu_res[31:0]
+     Start_State:       00000005
+     State_Format:      Hex
+     Number_Edges:      14
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 0000000C
+          Edge:               250000000.0 00000003
+          Edge:               350000000.0 00000007
+          Edge:               450000000.0 00000004
+          Edge:               550000000.0 0000000B
+          Edge:               650000000.0 00000008
+          Edge:               750000000.0 00000004
+          Edge:               950000000.0 00000000
+          Edge:               1050000000.0 00000001
+          Edge:               1250000000.0 FFFFFFFC
+          Edge:               1350000000.0 00000050
+          Edge:               1550000000.0 00000000
+          Edge:               1650000000.0 00000054
+          Edge:               1750000000.0 00000000
+Digital_Signal
+     Position:          42
+     Height:            24
+     Space_Above:       24
+     Name:              zero
+     Start_State:       0
+     Number_Edges:      5
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               950000000.0 1
+          Edge:               1050000000.0 0
+          Edge:               1550000000.0 1
+          Edge:               1650000000.0 0
+          Edge:               1750000000.0 1
+Digital_Bus
+     Position:          43
+     Height:            24
+     Space_Above:       24
+     Name:              shiftedbranchaddress[31:0]
+     Start_State:       00000014
+     State_Format:      Hex
+     Number_Edges:      17
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 00000030
+          Edge:               250000000.0 FFFFFFDC
+          Edge:               350000000.0 00008094
+          Edge:               450000000.0 0000A090
+          Edge:               550000000.0 0000A080
+          Edge:               650000000.0 00000028
+          Edge:               750000000.0 000080A8
+          Edge:               850000000.0 00000004
+          Edge:               950000000.0 00000000
+          Edge:               1050000000.0 000080A8
+          Edge:               1150000000.0 0000E080
+          Edge:               1250000000.0 0000E088
+          Edge:               1350000000.0 00000110
+          Edge:               1450000000.0 00000140
+          Edge:               1550000000.0 00000044
+          Edge:               1650000000.0 00000150
+          Edge:               1750000000.0 00000000
+Digital_Bus
+     Position:          44
+     Height:            24
+     Space_Above:       24
+     Name:              jaddress[31:0]
+     Start_State:       00080014
+     State_Format:      Hex
+     Number_Edges:      17
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 000C0030
+          Edge:               250000000.0 019FFFDC
+          Edge:               350000000.0 03888094
+          Edge:               450000000.0 0190A090
+          Edge:               550000000.0 0290A080
+          Edge:               650000000.0 029C0028
+          Edge:               750000000.0 019080A8
+          Edge:               850000000.0 02000004
+          Edge:               950000000.0 00140000
+          Edge:               1050000000.0 038880A8
+          Edge:               1150000000.0 0214E080
+          Edge:               1250000000.0 0388E088
+          Edge:               1350000000.0 019C0110
+          Edge:               1450000000.0 00080140
+          Edge:               1550000000.0 00000044
+          Edge:               1650000000.0 00080150
+          Edge:               1750000000.0 00000000
+Digital_Bus
+     Position:          45
+     Height:            24
+     Space_Above:       24
+     Name:              branchaddress[31:0]
+     Start_State:       00000018
+     State_Format:      Hex
+     Number_Edges:      17
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 00000038
+          Edge:               250000000.0 FFFFFFE8
+          Edge:               350000000.0 000080A4
+          Edge:               450000000.0 0000A0A4
+          Edge:               550000000.0 0000A098
+          Edge:               650000000.0 00000044
+          Edge:               750000000.0 000080C8
+          Edge:               850000000.0 00000028
+          Edge:               1050000000.0 000080D4
+          Edge:               1150000000.0 0000E0B0
+          Edge:               1250000000.0 0000E0BC
+          Edge:               1350000000.0 00000148
+          Edge:               1450000000.0 0000017C
+          Edge:               1550000000.0 00000084
+          Edge:               1650000000.0 00000198
+          Edge:               1750000000.0 0000004C
+          Edge:               1850000000.0 00000050
+Digital_Bus
+     Position:          46
+     Height:            24
+     Space_Above:       24
+     Name:              addressorbranch[31:0]
+     Start_State:       00000004
+     State_Format:      Hex
+     Number_Edges:      18
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 00000008
+          Edge:               250000000.0 0000000C
+          Edge:               350000000.0 00000010
+          Edge:               450000000.0 00000014
+          Edge:               550000000.0 00000018
+          Edge:               650000000.0 0000001C
+          Edge:               750000000.0 00000020
+          Edge:               850000000.0 00000024
+          Edge:               950000000.0 00000028
+          Edge:               1050000000.0 0000002C
+          Edge:               1150000000.0 00000030
+          Edge:               1250000000.0 00000034
+          Edge:               1350000000.0 00000038
+          Edge:               1450000000.0 0000003C
+          Edge:               1550000000.0 00000040
+          Edge:               1650000000.0 00000048
+          Edge:               1750000000.0 0000004C
+          Edge:               1850000000.0 00000050
+Digital_Bus
+     Position:          47
+     Height:            24
+     Space_Above:       24
+     Name:              addressorjump[31:0]
+     Start_State:       00000004
+     State_Format:      Hex
+     Number_Edges:      18
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               150000000.0 00000008
+          Edge:               250000000.0 0000000C
+          Edge:               350000000.0 00000010
+          Edge:               450000000.0 00000014
+          Edge:               550000000.0 00000018
+          Edge:               650000000.0 0000001C
+          Edge:               750000000.0 00000020
+          Edge:               850000000.0 00000024
+          Edge:               950000000.0 00000028
+          Edge:               1050000000.0 0000002C
+          Edge:               1150000000.0 00000030
+          Edge:               1250000000.0 00000034
+          Edge:               1350000000.0 00000038
+          Edge:               1450000000.0 0000003C
+          Edge:               1550000000.0 00000044
+          Edge:               1650000000.0 00000048
+          Edge:               1750000000.0 0000004C
+          Edge:               1850000000.0 00000050
+Digital_Bus
+     Position:          48
+     Height:            24
+     Space_Above:       24
+     Name:              memorydata[31:0]
+     Start_State:       00000000
+     State_Format:      Hex
+     Number_Edges:      2
+     Rise_Time:         0.2
+     Fall_Time:         0.2
+          Edge:               1500000000.0 FFFFFFFC
+          Edge:               1600000000.0 00000000
