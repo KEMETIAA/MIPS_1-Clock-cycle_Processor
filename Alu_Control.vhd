@@ -16,6 +16,7 @@ entity Alu_Control is
          "0010" when Alu_Op = "00" else
          "0110" when Alu_Op = "01" else
          "0010" when Alu_Op = "10" and funct ="100000" else --add
+         "0010" when Alu_Op = "10" and funct ="110000" else --add lwr
          "0000" when Alu_Op = "10" and funct ="100100" else --and
          "1100" when Alu_Op = "10" and funct ="100111" else --nor'
          "0001" when Alu_Op = "10" and funct ="100101" else --or

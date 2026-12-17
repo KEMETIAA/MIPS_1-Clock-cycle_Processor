@@ -63,10 +63,10 @@ begin
         RegWrite <= '1'; 
     end if;
     
-    if instruction = "100110" then -- lwr
-        MemRead  <= '1';
+    if instruction = "000000"and funct="110000" then -- lwr
+        MemRead <='1';
         MemtoReg <= '1';
-        ALUSrc   <= '1';
+        ALUOp <= "10";
         RegWrite <= '1';
         LWR <= '1'; 
     end if;
