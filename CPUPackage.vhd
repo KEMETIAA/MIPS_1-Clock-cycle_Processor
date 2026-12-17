@@ -30,7 +30,6 @@ package CPUPackage is
         MemWrite : out STD_LOGIC;
         ALUSrc : out STD_LOGIC;
         RegWrite : out STD_LOGIC;
-        LWR : out STD_LOGIC;
         bg : out STD_LOGIC;
         orequal : out STD_LOGIC;
         bspecial : out STD_LOGIC;

@@ -1,22 +1,22 @@
 module shiftleft2_Bshiftarch_32_32
   (input  [31:0] a,
    output [31:0] b);
-  wire [31:0] n545;
-  assign b = n545; //(module output)
+  wire [31:0] n557;
+  assign b = n557; //(module output)
   /*# ShiftLeft2.vhd:18:27 */
-  assign n545 = a << 31'b0000000000000000000000000000010;
+  assign n557 = a << 31'b0000000000000000000000000000010;
 endmodule
 
 module shiftleft2_Bshiftarch_26_28
   (input  [25:0] a,
    output [27:0] b);
-  wire [27:0] n540;
-  wire [27:0] n542;
-  assign b = n542; //(module output)
+  wire [27:0] n552;
+  wire [27:0] n554;
+  assign b = n554; //(module output)
   /*# ShiftLeft2.vhd:18:38 */
-  assign n540 = {2'b0, a};  // uext
+  assign n552 = {2'b0, a};  // uext
   /*# ShiftLeft2.vhd:18:27 */
-  assign n542 = n540 << 31'b0000000000000000000000000000010;
+  assign n554 = n552 << 31'b0000000000000000000000000000010;
 endmodule
 
 module datamemory_Bbehavioral
@@ -26,17 +26,17 @@ module datamemory_Bbehavioral
    input  memwrite,
    input  memread,
    output [31:0] readdata);
-  wire [5:0] n517;
-  wire [5:0] n525;
-  wire [31:0] n531;
-  wire [31:0] n537; // mem_rd
-  assign readdata = n531; //(module output)
+  wire [5:0] n529;
+  wire [5:0] n537;
+  wire [31:0] n543;
+  wire [31:0] n549; // mem_rd
+  assign readdata = n543; //(module output)
   /*# DataMemory.vhd:28:48 */
-  assign n517 = address[7:2]; // extract
+  assign n529 = address[7:2]; // extract
   /*# DataMemory.vhd:32:48 */
-  assign n525 = address[7:2]; // extract
+  assign n537 = address[7:2]; // extract
   /*# DataMemory.vhd:32:64 */
-  assign n531 = memread ? n537 : 32'b00000000000000000000000000000000;
+  assign n543 = memread ? n549 : 32'b00000000000000000000000000000000;
   /*# DataMemory.vhd:32:21 */
   reg [31:0] ram[63:0] ; // memory
   initial begin
@@ -105,10 +105,10 @@ module datamemory_Bbehavioral
     ram[1] = 32'b00000000000000000000000000000000;
     ram[0] = 32'b00000000000000000000000000000000;
     end
-  assign n537 = ram[n525];
+  assign n549 = ram[n537];
   always @(posedge clk)
     if (memwrite)
-      ram[n517] <= writedata;
+      ram[n529] <= writedata;
   /*# DataMemory.vhd:32:21 */
   /*# DataMemory.vhd:28:21 */
 endmodule
@@ -123,254 +123,266 @@ module alu_Balu_arch
   wire [31:0] bb;
   wire [31:0] outsignal;
   wire vflag;
-  wire [31:0] n454;
-  wire [31:0] n456;
-  wire n457;
-  wire [31:0] n458;
-  wire [32:0] n460;
-  wire n461;
-  wire [32:0] n462;
-  wire [32:0] n463;
-  wire n464;
-  wire [32:0] n465;
-  wire [32:0] n467;
-  wire [32:0] n469;
-  wire [32:0] n470;
-  wire n472;
+  wire [31:0] n466;
+  wire [31:0] n468;
+  wire n469;
+  wire [31:0] n470;
+  wire [32:0] n472;
   wire n473;
-  wire n474;
-  wire n475;
+  wire [32:0] n474;
+  wire [32:0] n475;
   wire n476;
-  wire n477;
-  wire n478;
-  wire n479;
-  wire n480;
-  wire [31:0] n482;
+  wire [32:0] n477;
+  wire [32:0] n479;
+  wire [32:0] n481;
+  wire [32:0] n482;
   wire n484;
-  wire [31:0] n485;
-  wire [31:0] n486;
+  wire n485;
+  wire n486;
+  wire n487;
   wire n488;
-  wire [31:0] n489;
-  wire [31:0] n490;
+  wire n489;
+  wire n490;
+  wire n491;
   wire n492;
-  wire [31:0] n493;
   wire [31:0] n494;
   wire n496;
   wire [31:0] n497;
   wire [31:0] n498;
-  wire [31:0] n499;
-  wire n501;
+  wire n500;
+  wire [31:0] n501;
   wire [31:0] n502;
-  wire n503;
   wire n504;
+  wire [31:0] n505;
   wire [31:0] n506;
-  wire n509;
-  wire n510;
+  wire n508;
+  wire [31:0] n509;
+  wire [31:0] n510;
+  wire [31:0] n511;
+  wire n513;
+  wire [31:0] n514;
+  wire n515;
+  wire n516;
+  wire [31:0] n518;
+  wire n521;
+  wire n522;
   assign dataout = outsignal; //(module output)
-  assign zflag = n510; //(module output)
+  assign zflag = n522; //(module output)
   /*# alu.vhd:16:8 */
-  assign result = n465; // (signal)
+  assign result = n477; // (signal)
   /*# alu.vhd:17:8 */
-  assign bb = n458; // (signal)
+  assign bb = n470; // (signal)
   /*# alu.vhd:18:8 */
-  assign outsignal = n485; // (signal)
+  assign outsignal = n497; // (signal)
   /*# alu.vhd:19:8 */
-  assign vflag = n480; // (signal)
+  assign vflag = n492; // (signal)
   /*# alu.vhd:21:37 */
-  assign n454 = ~data2;
+  assign n466 = ~data2;
   /*# alu.vhd:21:48 */
-  assign n456 = n454 + 32'b00000000000000000000000000000001;
+  assign n468 = n466 + 32'b00000000000000000000000000000001;
   /*# alu.vhd:21:63 */
-  assign n457 = aluop[2]; // extract
+  assign n469 = aluop[2]; // extract
   /*# alu.vhd:21:53 */
-  assign n458 = n457 ? n456 : data2;
+  assign n470 = n469 ? n468 : data2;
   /*# alu.vhd:22:36 */
-  assign n460 = {1'b0, data1};
+  assign n472 = {1'b0, data1};
   /*# alu.vhd:22:59 */
-  assign n461 = bb[31]; // extract
+  assign n473 = bb[31]; // extract
   /*# alu.vhd:22:63 */
-  assign n462 = {n461, bb};
+  assign n474 = {n473, bb};
   /*# alu.vhd:22:54 */
-  assign n463 = n460 + n462;
+  assign n475 = n472 + n474;
   /*# alu.vhd:22:89 */
-  assign n464 = aluop[2]; // extract
+  assign n476 = aluop[2]; // extract
   /*# alu.vhd:22:79 */
-  assign n465 = n464 ? n463 : n470;
+  assign n477 = n476 ? n475 : n482;
   /*# alu.vhd:22:125 */
-  assign n467 = {1'b0, data1};
+  assign n479 = {1'b0, data1};
   /*# alu.vhd:22:149 */
-  assign n469 = {1'b0, bb};
+  assign n481 = {1'b0, bb};
   /*# alu.vhd:22:143 */
-  assign n470 = n467 + n469;
+  assign n482 = n479 + n481;
   /*# alu.vhd:23:33 */
-  assign n472 = data1[31]; // extract
+  assign n484 = data1[31]; // extract
   /*# alu.vhd:23:46 */
-  assign n473 = data2[31]; // extract
+  assign n485 = data2[31]; // extract
   /*# alu.vhd:23:38 */
-  assign n474 = n472 != n473;
+  assign n486 = n484 != n485;
   /*# alu.vhd:23:67 */
-  assign n475 = result[31]; // extract
+  assign n487 = result[31]; // extract
   /*# alu.vhd:23:79 */
-  assign n476 = data1[31]; // extract
+  assign n488 = data1[31]; // extract
   /*# alu.vhd:23:72 */
-  assign n477 = n475 == n476;
+  assign n489 = n487 == n488;
   /*# alu.vhd:23:57 */
-  assign n478 = ~n477;
+  assign n490 = ~n489;
   /*# alu.vhd:23:52 */
-  assign n479 = n478 & n474;
+  assign n491 = n490 & n486;
   /*# alu.vhd:23:22 */
-  assign n480 = n479 ? 1'b1 : 1'b0;
+  assign n492 = n491 ? 1'b1 : 1'b0;
   /*# alu.vhd:25:24 */
-  assign n482 = data1 & data2;
+  assign n494 = data1 & data2;
   /*# alu.vhd:25:45 */
-  assign n484 = aluop == 4'b0000;
+  assign n496 = aluop == 4'b0000;
   /*# alu.vhd:25:34 */
-  assign n485 = n484 ? n482 : n489;
+  assign n497 = n496 ? n494 : n501;
   /*# alu.vhd:26:19 */
-  assign n486 = data1 | data2;
-  /*# alu.vhd:26:39 */
-  assign n488 = aluop == 4'b0001;
-  /*# alu.vhd:25:54 */
-  assign n489 = n488 ? n486 : n493;
-  /*# alu.vhd:27:19 */
-  assign n490 = result[31:0]; // extract
-  /*# alu.vhd:27:45 */
-  assign n492 = aluop == 4'b0010;
-  /*# alu.vhd:26:48 */
-  assign n493 = n492 ? n490 : n497;
-  /*# alu.vhd:28:19 */
-  assign n494 = result[31:0]; // extract
-  /*# alu.vhd:28:44 */
-  assign n496 = aluop == 4'b0110;
-  /*# alu.vhd:27:54 */
-  assign n497 = n496 ? n494 : n502;
-  /*# alu.vhd:29:24 */
   assign n498 = data1 | data2;
+  /*# alu.vhd:26:39 */
+  assign n500 = aluop == 4'b0001;
+  /*# alu.vhd:25:54 */
+  assign n501 = n500 ? n498 : n505;
+  /*# alu.vhd:27:19 */
+  assign n502 = result[31:0]; // extract
+  /*# alu.vhd:27:45 */
+  assign n504 = aluop == 4'b0010;
+  /*# alu.vhd:26:48 */
+  assign n505 = n504 ? n502 : n509;
+  /*# alu.vhd:28:19 */
+  assign n506 = result[31:0]; // extract
+  /*# alu.vhd:28:44 */
+  assign n508 = aluop == 4'b0110;
+  /*# alu.vhd:27:54 */
+  assign n509 = n508 ? n506 : n514;
+  /*# alu.vhd:29:24 */
+  assign n510 = data1 | data2;
   /*# alu.vhd:29:14 */
-  assign n499 = ~n498;
+  assign n511 = ~n510;
   /*# alu.vhd:29:46 */
-  assign n501 = aluop == 4'b1100;
+  assign n513 = aluop == 4'b1100;
   /*# alu.vhd:28:52 */
-  assign n502 = n501 ? n499 : n506;
+  assign n514 = n513 ? n511 : n518;
   /*# alu.vhd:30:41 */
-  assign n503 = result[31]; // extract
+  assign n515 = result[31]; // extract
   /*# alu.vhd:30:46 */
-  assign n504 = n503 ^ vflag;
+  assign n516 = n515 ^ vflag;
   /*# alu.vhd:30:32 */
-  assign n506 = {31'b0000000000000000000000000000000, n504};
+  assign n518 = {31'b0000000000000000000000000000000, n516};
   /*# alu.vhd:34:46 */
-  assign n509 = outsignal == 32'b00000000000000000000000000000000;
+  assign n521 = outsignal == 32'b00000000000000000000000000000000;
   /*# alu.vhd:34:18 */
-  assign n510 = n509 ? 1'b1 : 1'b0;
+  assign n522 = n521 ? 1'b1 : 1'b0;
 endmodule
 
 module alu_control_Bhadidigger
   (input  [1:0] alu_op,
    input  [5:0] funct,
    output [3:0] alu_op_in);
-  wire n406;
-  wire [3:0] n407;
-  wire n410;
-  wire [3:0] n411;
-  wire n414;
-  wire n416;
-  wire n417;
-  wire [3:0] n418;
+  wire n411;
+  wire [3:0] n412;
+  wire n415;
+  wire [3:0] n416;
+  wire n419;
   wire n421;
-  wire n423;
-  wire n424;
-  wire [3:0] n425;
+  wire n422;
+  wire [3:0] n423;
+  wire n426;
   wire n428;
-  wire n430;
-  wire n431;
-  wire [3:0] n432;
+  wire n429;
+  wire [3:0] n430;
+  wire n433;
   wire n435;
-  wire n437;
-  wire n438;
-  wire [3:0] n439;
+  wire n436;
+  wire [3:0] n437;
+  wire n440;
   wire n442;
-  wire n444;
-  wire n445;
-  wire [3:0] n446;
+  wire n443;
+  wire [3:0] n444;
+  wire n447;
   wire n449;
-  wire [3:0] n450;
-  assign alu_op_in = n407; //(module output)
+  wire n450;
+  wire [3:0] n451;
+  wire n454;
+  wire n456;
+  wire n457;
+  wire [3:0] n458;
+  wire n461;
+  wire [3:0] n462;
+  assign alu_op_in = n412; //(module output)
   /*# Alu_Control.vhd:16:29 */
-  assign n406 = alu_op == 2'b00;
+  assign n411 = alu_op == 2'b00;
   /*# Alu_Control.vhd:16:17 */
-  assign n407 = n406 ? 4'b0010 : n411;
+  assign n412 = n411 ? 4'b0010 : n416;
   /*# Alu_Control.vhd:17:29 */
-  assign n410 = alu_op == 2'b01;
+  assign n415 = alu_op == 2'b01;
   /*# Alu_Control.vhd:16:36 */
-  assign n411 = n410 ? 4'b0110 : n418;
+  assign n416 = n415 ? 4'b0110 : n423;
   /*# Alu_Control.vhd:18:29 */
-  assign n414 = alu_op == 2'b10;
+  assign n419 = alu_op == 2'b10;
   /*# Alu_Control.vhd:18:46 */
-  assign n416 = funct == 6'b100000;
+  assign n421 = funct == 6'b100000;
   /*# Alu_Control.vhd:18:36 */
-  assign n417 = n416 & n414;
+  assign n422 = n421 & n419;
   /*# Alu_Control.vhd:17:36 */
-  assign n418 = n417 ? 4'b0010 : n425;
+  assign n423 = n422 ? 4'b0010 : n430;
   /*# Alu_Control.vhd:19:29 */
-  assign n421 = alu_op == 2'b10;
+  assign n426 = alu_op == 2'b10;
   /*# Alu_Control.vhd:19:46 */
-  assign n423 = funct == 6'b100100;
+  assign n428 = funct == 6'b110000;
   /*# Alu_Control.vhd:19:36 */
-  assign n424 = n423 & n421;
+  assign n429 = n428 & n426;
   /*# Alu_Control.vhd:18:56 */
-  assign n425 = n424 ? 4'b0000 : n432;
+  assign n430 = n429 ? 4'b0010 : n437;
   /*# Alu_Control.vhd:20:29 */
-  assign n428 = alu_op == 2'b10;
+  assign n433 = alu_op == 2'b10;
   /*# Alu_Control.vhd:20:46 */
-  assign n430 = funct == 6'b100111;
+  assign n435 = funct == 6'b100100;
   /*# Alu_Control.vhd:20:36 */
-  assign n431 = n430 & n428;
+  assign n436 = n435 & n433;
   /*# Alu_Control.vhd:19:56 */
-  assign n432 = n431 ? 4'b1100 : n439;
+  assign n437 = n436 ? 4'b0000 : n444;
   /*# Alu_Control.vhd:21:29 */
-  assign n435 = alu_op == 2'b10;
+  assign n440 = alu_op == 2'b10;
   /*# Alu_Control.vhd:21:46 */
-  assign n437 = funct == 6'b100101;
+  assign n442 = funct == 6'b100111;
   /*# Alu_Control.vhd:21:36 */
-  assign n438 = n437 & n435;
+  assign n443 = n442 & n440;
   /*# Alu_Control.vhd:20:56 */
-  assign n439 = n438 ? 4'b0001 : n446;
+  assign n444 = n443 ? 4'b1100 : n451;
   /*# Alu_Control.vhd:22:29 */
-  assign n442 = alu_op == 2'b10;
+  assign n447 = alu_op == 2'b10;
   /*# Alu_Control.vhd:22:46 */
-  assign n444 = funct == 6'b100010;
+  assign n449 = funct == 6'b100101;
   /*# Alu_Control.vhd:22:36 */
-  assign n445 = n444 & n442;
+  assign n450 = n449 & n447;
   /*# Alu_Control.vhd:21:56 */
-  assign n446 = n445 ? 4'b0110 : n450;
+  assign n451 = n450 ? 4'b0001 : n458;
   /*# Alu_Control.vhd:23:29 */
-  assign n449 = alu_op == 2'b11;
+  assign n454 = alu_op == 2'b10;
+  /*# Alu_Control.vhd:23:46 */
+  assign n456 = funct == 6'b100010;
+  /*# Alu_Control.vhd:23:36 */
+  assign n457 = n456 & n454;
   /*# Alu_Control.vhd:22:56 */
-  assign n450 = n449 ? 4'b0111 : 4'b0000;
+  assign n458 = n457 ? 4'b0110 : n462;
+  /*# Alu_Control.vhd:24:29 */
+  assign n461 = alu_op == 2'b11;
+  /*# Alu_Control.vhd:23:56 */
+  assign n462 = n461 ? 4'b0111 : 4'b0000;
 endmodule
 
 module signextend_Bsignextendarch
   (input  [15:0] a,
    output [31:0] b);
   wire [31:0] c;
-  wire [31:0] n397;
-  wire n398;
-  wire n399;
-  wire [31:0] n400;
   wire [31:0] n402;
+  wire n403;
+  wire n404;
+  wire [31:0] n405;
+  wire [31:0] n407;
   assign b = c; //(module output)
   /*# SignExtend.vhd:12:8 */
-  assign c = n400; // (signal)
+  assign c = n405; // (signal)
   /*# SignExtend.vhd:14:18 */
-  assign n397 = {16'b0000000000000000, a};
+  assign n402 = {16'b0000000000000000, a};
   /*# SignExtend.vhd:14:28 */
-  assign n398 = a[15]; // extract
+  assign n403 = a[15]; // extract
   /*# SignExtend.vhd:14:33 */
-  assign n399 = ~n398;
+  assign n404 = ~n403;
   /*# SignExtend.vhd:14:22 */
-  assign n400 = n399 ? n397 : n402;
+  assign n405 = n404 ? n402 : n407;
   /*# SignExtend.vhd:14:52 */
-  assign n402 = {16'b1111111111111111, a};
+  assign n407 = {16'b1111111111111111, a};
 endmodule
 
 module registerfile_Bregister_file_arch
@@ -382,25 +394,25 @@ module registerfile_Bregister_file_arch
    output [31:0] data1,
    output [31:0] data2,
    input  clk);
-  wire [30:0] n375;
-  wire [31:0] n376;
-  wire n378;
-  wire n379;
-  wire n386;
-  wire [31:0] n392; // mem_rd
-  wire [31:0] n393; // mem_rd
-  assign data1 = n393; //(module output)
-  assign data2 = n392; //(module output)
+  wire [30:0] n380;
+  wire [31:0] n381;
+  wire n383;
+  wire n384;
+  wire n391;
+  wire [31:0] n397; // mem_rd
+  wire [31:0] n398; // mem_rd
+  assign data1 = n398; //(module output)
+  assign data2 = n397; //(module output)
   /*# RegisterFile.vhd:28:69 */
-  assign n375 = {26'b0, write_sel};  // uext
+  assign n380 = {26'b0, write_sel};  // uext
   /*# RegisterFile.vhd:28:101 */
-  assign n376 = {1'b0, n375};  // uext
+  assign n381 = {1'b0, n380};  // uext
   /*# RegisterFile.vhd:28:101 */
-  assign n378 = n376 == 32'b00000000000000000000000000000000;
+  assign n383 = n381 == 32'b00000000000000000000000000000000;
   /*# RegisterFile.vhd:28:65 */
-  assign n379 = ~n378;
+  assign n384 = ~n383;
   /*# RegisterFile.vhd:28:38 */
-  assign n386 = n379 & write_ena;
+  assign n391 = n384 & write_ena;
   /*# RegisterFile.vhd:23:24 */
   reg [31:0] registers[31:0] ; // memory
   initial begin
@@ -437,10 +449,10 @@ module registerfile_Bregister_file_arch
     registers[1] = 32'b00000000000000000000000000000000;
     registers[0] = 32'b00000000000000000000000000000000;
     end
-  assign n392 = registers[read_sel2];
-  assign n393 = registers[read_sel1];
+  assign n397 = registers[read_sel2];
+  assign n398 = registers[read_sel1];
   always @(posedge clk)
-    if (n386)
+    if (n391)
       registers[write_sel] <= write_data;
   /*# RegisterFile.vhd:24:24 */
   /*# RegisterFile.vhd:23:24 */
@@ -480,75 +492,78 @@ module control_Bcontrolarch
   wire n228;
   wire n230;
   wire n232;
-  wire n234;
-  wire n236;
-  wire n238;
-  wire n241;
-  wire n244;
-  wire n247;
-  wire n250;
+  wire n233;
+  wire n235;
+  wire n237;
+  wire n239;
+  wire [1:0] n241;
+  wire n243;
+  wire n246;
+  wire n249;
   wire n252;
   wire n255;
-  wire n258;
-  wire n261;
-  wire [1:0] n264;
+  wire n257;
+  wire n260;
+  wire n263;
   wire n266;
-  wire n268;
-  wire [1:0] n270;
+  wire [1:0] n269;
+  wire n271;
   wire n273;
-  wire n277;
-  wire n280;
+  wire [1:0] n275;
+  wire n278;
   wire n282;
-  wire [1:0] n284;
+  wire n285;
   wire n287;
-  wire n290;
+  wire [1:0] n289;
   wire n292;
-  wire n294;
-  wire [1:0] n296;
-  wire n298;
-  wire n300;
-  wire n302;
-  wire n304;
-  wire n306;
-  wire [1:0] n308;
-  wire n310;
-  wire n312;
-  wire n314;
-  wire n316;
+  wire n295;
+  wire n297;
+  wire n299;
+  wire [1:0] n301;
+  wire n303;
+  wire n305;
+  wire n307;
+  wire n309;
+  wire n311;
+  wire [1:0] n313;
+  wire n315;
+  wire n317;
   wire n319;
-  wire n322;
+  wire n321;
   wire n324;
-  wire n326;
+  wire n327;
   wire n329;
-  wire n332;
+  wire n331;
   wire n334;
-  wire n336;
-  wire n338;
-  wire n340;
-  wire n342;
-  wire n344;
-  wire n346;
-  wire n348;
+  wire n337;
+  wire n339;
+  wire n341;
+  wire n343;
+  wire n345;
+  wire n347;
   wire n349;
   wire n351;
   wire n353;
+  wire n354;
   wire n356;
-  assign regdst = n197; //(module output)
-  assign jump = n334; //(module output)
-  assign branch = n306; //(module output)
-  assign memread = n336; //(module output)
-  assign memtoreg = n234; //(module output)
-  assign aluop = n308; //(module output)
-  assign memwrite = n247; //(module output)
-  assign alusrc = n338; //(module output)
-  assign regwrite = n351; //(module output)
-  assign lwr = n241; //(module output)
-  assign bg = n298; //(module output)
-  assign orequal = n300; //(module output)
-  assign bspecial = n310; //(module output)
-  assign jm = n342; //(module output)
-  assign jal = n353; //(module output)
-  assign jr = n356; //(module output)
+  wire n358;
+  wire n361;
+  assign regdst = n235; //(module output)
+  assign jump = n339; //(module output)
+  assign branch = n311; //(module output)
+  assign memread = n341; //(module output)
+  assign memtoreg = n239; //(module output)
+  assign aluop = n313; //(module output)
+  assign memwrite = n252; //(module output)
+  assign alusrc = n343; //(module output)
+  assign regwrite = n356; //(module output)
+  assign lwr = n246; //(module output)
+  assign bg = n303; //(module output)
+  assign orequal = n305; //(module output)
+  assign bspecial = n315; //(module output)
+  assign jm = n347; //(module output)
+  assign jal = n358; //(module output)
+  assign jr = n361; //(module output)
   /*# Control.vhd:48:20 */
   assign n194 = instruction == 6'b000000;
   /*# Control.vhd:48:5 */
@@ -574,115 +589,121 @@ module control_Bcontrolarch
   /*# Control.vhd:61:5 */
   assign n228 = n224 ? 1'b1 : n222;
   /*# Control.vhd:66:20 */
-  assign n230 = instruction == 6'b100110;
+  assign n230 = instruction == 6'b000000;
+  /*# Control.vhd:66:39 */
+  assign n232 = funct == 6'b110000;
+  /*# Control.vhd:66:30 */
+  assign n233 = n232 & n230;
   /*# Control.vhd:66:5 */
-  assign n232 = n230 ? 1'b1 : n211;
+  assign n235 = n233 ? 1'b1 : n197;
   /*# Control.vhd:66:5 */
-  assign n234 = n230 ? 1'b1 : n215;
+  assign n237 = n233 ? 1'b1 : n211;
   /*# Control.vhd:66:5 */
-  assign n236 = n230 ? 1'b1 : n226;
+  assign n239 = n233 ? 1'b1 : n215;
   /*# Control.vhd:66:5 */
-  assign n238 = n230 ? 1'b1 : n228;
+  assign n241 = n233 ? 2'b10 : n201;
   /*# Control.vhd:66:5 */
-  assign n241 = n230 ? 1'b1 : 1'b0;
-  /*# Control.vhd:74:20 */
-  assign n244 = instruction == 6'b101011;
-  /*# Control.vhd:74:5 */
-  assign n247 = n244 ? 1'b1 : 1'b0;
-  /*# Control.vhd:74:5 */
-  assign n250 = n244 ? 1'b1 : n236;
-  /*# Control.vhd:79:20 */
-  assign n252 = instruction == 6'b000010;
-  /*# Control.vhd:79:5 */
-  assign n255 = n252 ? 1'b1 : 1'b0;
-  /*# Control.vhd:83:20 */
-  assign n258 = instruction == 6'b000100;
-  /*# Control.vhd:83:5 */
-  assign n261 = n258 ? 1'b1 : 1'b0;
-  /*# Control.vhd:83:5 */
-  assign n264 = n258 ? 2'b01 : n201;
-  /*# Control.vhd:88:20 */
-  assign n266 = instruction == 6'b100000;
-  /*# Control.vhd:88:5 */
-  assign n268 = n266 ? 1'b1 : n261;
-  /*# Control.vhd:88:5 */
-  assign n270 = n266 ? 2'b01 : n264;
-  /*# Control.vhd:88:5 */
-  assign n273 = n266 ? 1'b1 : 1'b0;
-  /*# Control.vhd:88:5 */
-  assign n277 = n266 ? 1'b1 : 1'b0;
-  /*# Control.vhd:95:20 */
-  assign n280 = instruction == 6'b100001;
-  /*# Control.vhd:95:5 */
-  assign n282 = n280 ? 1'b1 : n268;
-  /*# Control.vhd:95:5 */
-  assign n284 = n280 ? 2'b01 : n270;
-  /*# Control.vhd:95:5 */
-  assign n287 = n280 ? 1'b1 : 1'b0;
-  /*# Control.vhd:95:5 */
-  assign n290 = n280 ? 1'b1 : n277;
-  /*# Control.vhd:102:20 */
-  assign n292 = instruction == 6'b101000;
-  /*# Control.vhd:102:5 */
-  assign n294 = n292 ? 1'b1 : n282;
-  /*# Control.vhd:102:5 */
-  assign n296 = n292 ? 2'b01 : n284;
-  /*# Control.vhd:102:5 */
-  assign n298 = n292 ? 1'b1 : n287;
-  /*# Control.vhd:102:5 */
-  assign n300 = n292 ? 1'b1 : n273;
-  /*# Control.vhd:102:5 */
-  assign n302 = n292 ? 1'b1 : n290;
-  /*# Control.vhd:110:20 */
-  assign n304 = instruction == 6'b101001;
-  /*# Control.vhd:110:5 */
-  assign n306 = n304 ? 1'b1 : n294;
-  /*# Control.vhd:110:5 */
-  assign n308 = n304 ? 2'b01 : n296;
-  /*# Control.vhd:110:5 */
-  assign n310 = n304 ? 1'b1 : n302;
-  /*# Control.vhd:116:20 */
-  assign n312 = instruction == 6'b000001;
-  /*# Control.vhd:116:5 */
-  assign n314 = n312 ? 1'b1 : n232;
-  /*# Control.vhd:116:5 */
-  assign n316 = n312 ? 1'b1 : n250;
-  /*# Control.vhd:116:5 */
-  assign n319 = n312 ? 1'b1 : 1'b0;
-  /*# Control.vhd:122:20 */
-  assign n322 = instruction == 6'b000011;
-  /*# Control.vhd:122:5 */
-  assign n324 = n322 ? 1'b1 : n255;
-  /*# Control.vhd:122:5 */
-  assign n326 = n322 ? 1'b1 : n238;
-  /*# Control.vhd:122:5 */
-  assign n329 = n322 ? 1'b1 : 1'b0;
-  /*# Control.vhd:130:20 */
-  assign n332 = instruction == 6'b011100;
-  /*# Control.vhd:130:5 */
-  assign n334 = n332 ? 1'b1 : n324;
-  /*# Control.vhd:130:5 */
-  assign n336 = n332 ? 1'b1 : n314;
-  /*# Control.vhd:130:5 */
-  assign n338 = n332 ? 1'b1 : n316;
-  /*# Control.vhd:130:5 */
-  assign n340 = n332 ? 1'b1 : n326;
-  /*# Control.vhd:130:5 */
-  assign n342 = n332 ? 1'b1 : n319;
-  /*# Control.vhd:130:5 */
-  assign n344 = n332 ? 1'b1 : n329;
-  /*# Control.vhd:139:20 */
-  assign n346 = instruction == 6'b000000;
-  /*# Control.vhd:139:41 */
-  assign n348 = funct == 6'b001001;
-  /*# Control.vhd:139:31 */
-  assign n349 = n348 & n346;
-  /*# Control.vhd:139:5 */
-  assign n351 = n349 ? 1'b1 : n340;
-  /*# Control.vhd:139:5 */
-  assign n353 = n349 ? 1'b1 : n344;
-  /*# Control.vhd:139:5 */
-  assign n356 = n349 ? 1'b1 : 1'b0;
+  assign n243 = n233 ? 1'b1 : n228;
+  /*# Control.vhd:66:5 */
+  assign n246 = n233 ? 1'b1 : 1'b0;
+  /*# Control.vhd:75:20 */
+  assign n249 = instruction == 6'b101011;
+  /*# Control.vhd:75:5 */
+  assign n252 = n249 ? 1'b1 : 1'b0;
+  /*# Control.vhd:75:5 */
+  assign n255 = n249 ? 1'b1 : n226;
+  /*# Control.vhd:80:20 */
+  assign n257 = instruction == 6'b000010;
+  /*# Control.vhd:80:5 */
+  assign n260 = n257 ? 1'b1 : 1'b0;
+  /*# Control.vhd:84:20 */
+  assign n263 = instruction == 6'b000100;
+  /*# Control.vhd:84:5 */
+  assign n266 = n263 ? 1'b1 : 1'b0;
+  /*# Control.vhd:84:5 */
+  assign n269 = n263 ? 2'b01 : n241;
+  /*# Control.vhd:89:20 */
+  assign n271 = instruction == 6'b100000;
+  /*# Control.vhd:89:5 */
+  assign n273 = n271 ? 1'b1 : n266;
+  /*# Control.vhd:89:5 */
+  assign n275 = n271 ? 2'b01 : n269;
+  /*# Control.vhd:89:5 */
+  assign n278 = n271 ? 1'b1 : 1'b0;
+  /*# Control.vhd:89:5 */
+  assign n282 = n271 ? 1'b1 : 1'b0;
+  /*# Control.vhd:96:20 */
+  assign n285 = instruction == 6'b100001;
+  /*# Control.vhd:96:5 */
+  assign n287 = n285 ? 1'b1 : n273;
+  /*# Control.vhd:96:5 */
+  assign n289 = n285 ? 2'b01 : n275;
+  /*# Control.vhd:96:5 */
+  assign n292 = n285 ? 1'b1 : 1'b0;
+  /*# Control.vhd:96:5 */
+  assign n295 = n285 ? 1'b1 : n282;
+  /*# Control.vhd:103:20 */
+  assign n297 = instruction == 6'b101000;
+  /*# Control.vhd:103:5 */
+  assign n299 = n297 ? 1'b1 : n287;
+  /*# Control.vhd:103:5 */
+  assign n301 = n297 ? 2'b01 : n289;
+  /*# Control.vhd:103:5 */
+  assign n303 = n297 ? 1'b1 : n292;
+  /*# Control.vhd:103:5 */
+  assign n305 = n297 ? 1'b1 : n278;
+  /*# Control.vhd:103:5 */
+  assign n307 = n297 ? 1'b1 : n295;
+  /*# Control.vhd:111:20 */
+  assign n309 = instruction == 6'b101001;
+  /*# Control.vhd:111:5 */
+  assign n311 = n309 ? 1'b1 : n299;
+  /*# Control.vhd:111:5 */
+  assign n313 = n309 ? 2'b01 : n301;
+  /*# Control.vhd:111:5 */
+  assign n315 = n309 ? 1'b1 : n307;
+  /*# Control.vhd:117:20 */
+  assign n317 = instruction == 6'b000001;
+  /*# Control.vhd:117:5 */
+  assign n319 = n317 ? 1'b1 : n237;
+  /*# Control.vhd:117:5 */
+  assign n321 = n317 ? 1'b1 : n255;
+  /*# Control.vhd:117:5 */
+  assign n324 = n317 ? 1'b1 : 1'b0;
+  /*# Control.vhd:123:20 */
+  assign n327 = instruction == 6'b000011;
+  /*# Control.vhd:123:5 */
+  assign n329 = n327 ? 1'b1 : n260;
+  /*# Control.vhd:123:5 */
+  assign n331 = n327 ? 1'b1 : n243;
+  /*# Control.vhd:123:5 */
+  assign n334 = n327 ? 1'b1 : 1'b0;
+  /*# Control.vhd:131:20 */
+  assign n337 = instruction == 6'b011100;
+  /*# Control.vhd:131:5 */
+  assign n339 = n337 ? 1'b1 : n329;
+  /*# Control.vhd:131:5 */
+  assign n341 = n337 ? 1'b1 : n319;
+  /*# Control.vhd:131:5 */
+  assign n343 = n337 ? 1'b1 : n321;
+  /*# Control.vhd:131:5 */
+  assign n345 = n337 ? 1'b1 : n331;
+  /*# Control.vhd:131:5 */
+  assign n347 = n337 ? 1'b1 : n324;
+  /*# Control.vhd:131:5 */
+  assign n349 = n337 ? 1'b1 : n334;
+  /*# Control.vhd:140:20 */
+  assign n351 = instruction == 6'b000000;
+  /*# Control.vhd:140:41 */
+  assign n353 = funct == 6'b001001;
+  /*# Control.vhd:140:31 */
+  assign n354 = n353 & n351;
+  /*# Control.vhd:140:5 */
+  assign n356 = n354 ? 1'b1 : n345;
+  /*# Control.vhd:140:5 */
+  assign n358 = n354 ? 1'b1 : n349;
+  /*# Control.vhd:140:5 */
+  assign n361 = n354 ? 1'b1 : 1'b0;
 endmodule
 
 module instructionmemory_Bbehavioral
@@ -698,9 +719,9 @@ module instructionmemory_Bbehavioral
   assign readdata = n169; //(module output)
   /*# InstructionMemory.vhd:18:12 */
   always @*
-    ram = 1024'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000111110000000000000000010000010000000001000000000000000101000000000000000000000000000000000001000000000100000000000111111110000000100100000111110000000100100100000000010010000000000010000; // (isignal)
+    ram = 1024'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101011000000100000000000000100000000000100101010010000000011000010101100000010110000000000001100001000000000101100000000000110010010000000001010000000000000010000100000000010010000000000001000; // (isignal)
   initial
-    ram = 1024'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000111110000000000000000010000010000000001000000000000000101000000000000000000000000000000000001000000000100000000000111111110000000100100000111110000000100100100000000010010000000000010000;
+    ram = 1024'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101011000000100000000000000100000000000100101010010000000011000010101100000010110000000000001100001000000000101100000000000110010010000000001010000000000000010000100000000010010000000000001000;
   /*# InstructionMemory.vhd:50:48 */
   assign n162 = address[7:2]; // extract
   /*# InstructionMemory.vhd:50:21 */
@@ -736,12 +757,12 @@ module instructionmemory_Bbehavioral
     n172[8] = 32'b00000000000000000000000000000000;
     n172[7] = 32'b00000000000000000000000000000000;
     n172[6] = 32'b00000000000000000000000000000000;
-    n172[5] = 32'b00000011111000000000000000001000;
-    n172[4] = 32'b00100000000010000000000000001010;
-    n172[3] = 32'b00000000000000000000000000000000;
-    n172[2] = 32'b00100000000010000000000011111111;
-    n172[1] = 32'b00000001001000001111100000001001;
-    n172[0] = 32'b00100000000010010000000000010000;
+    n172[5] = 32'b10101100000010000000000000010000;
+    n172[4] = 32'b00000001001010100100000000110000;
+    n172[3] = 32'b10101100000010110000000000001100;
+    n172[2] = 32'b00100000000010110000000000011001;
+    n172[1] = 32'b00100000000010100000000000000100;
+    n172[0] = 32'b00100000000010010000000000001000;
     end
   assign n174 = n172[n164];
   /*# InstructionMemory.vhd:50:21 */

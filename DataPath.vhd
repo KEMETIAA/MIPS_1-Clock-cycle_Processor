@@ -20,7 +20,7 @@ architecture DataPath_arch of DataPath is
     signal PC_IN,PC_OUT : std_logic_vector(31 downto 0) := x"00000000";
     signal funct : STD_LOGIC_VECTOR(5 downto 0);
     signal RegDst,Jump,zero,PCSrc, Branch, MemRead, MemtoReg, MemoryWrite, ALUSrc, RegWrite : STD_LOGIC;
-    signal LWR, bg, orequal, bspecial, JM, JAL, JR : STD_LOGIC;
+    signal bg, orequal, bspecial, JM, JAL, JR : STD_LOGIC;
     signal ALUOp : STD_LOGIC_VECTOR(1 downto 0);
     signal writeReg : STD_LOGIC_VECTOR(4 downto 0);
     signal aluoperation : STD_LOGIC_VECTOR(3 downto 0);
@@ -61,7 +61,6 @@ begin
         MemWrite => MemoryWrite,
         ALUSrc => ALUSrc,
         RegWrite => RegWrite,
-        LWR => LWR,
         bg => bg,
         orequal => orequal,
         bspecial => bspecial,
@@ -107,7 +106,7 @@ begin
             dataout => alu_res,
             zflag   => zero
         );
-    mem_addr <= read_data1 when LWR = '1' else alu_res;
+    mem_addr <= alu_res;
     Data_Memory : DataMemory
      port map(
         clk => clk,

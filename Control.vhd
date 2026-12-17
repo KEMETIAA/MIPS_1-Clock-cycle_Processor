@@ -14,7 +14,6 @@ entity Control is
     MemWrite : out STD_LOGIC;
     ALUSrc : out STD_LOGIC;
     RegWrite : out STD_LOGIC;
-    LWR : out STD_LOGIC;
     bg : out STD_LOGIC;
     orequal : out STD_LOGIC;
     bspecial : out STD_LOGIC;
@@ -37,7 +36,6 @@ begin
     MemWrite <= '0';
     ALUSrc   <= '0';
     RegWrite <= '0';
-    LWR      <= '0';
     bg       <= '0';
     orequal  <= '0';
     bspecial <= '0';
@@ -67,8 +65,8 @@ begin
         MemRead <='1';
         MemtoReg <= '1';
         ALUOp <= "10";
-        RegWrite <= '1';
-        LWR <= '1'; 
+        RegWrite <= '1'; 
+        RegDst <= '1';
     end if;
 
     if instruction = "101011" then -- sw

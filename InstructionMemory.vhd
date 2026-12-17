@@ -34,12 +34,12 @@ architecture Behavioral of InstructionMemory is
             -- 15     => x"08000011", -- j    end
             -- 16     => x"20020001", -- addi $2, $0, 1
             -- 17     => x"ac020054", -- sw   $2, 84($0)
-                0      => x"20090010", -- addi $t0, $zero, 16     ($t0 = 0x10, target PC)
-                1      => x"0120F809", -- sw   $t0, 0($zero)      (DataMem[0] = 0x10)
-                2      => x"200800FF", -- jm   0($zero)           (PC <= DataMem[0] = 0x10)
-                3      => x"00000000",
-                4      => x"2008000A",
-                5      => x"03E00008",
+                0      => x"20090008", -- addi $t0, $zero, 16     ($t0 = 0x10, target PC)
+                1      => x"200A0004", -- sw   $t0, 0($zero)      (DataMem[0] = 0x10)
+                2      => x"200B0019", -- jm   0($zero)           (PC <= DataMem[0] = 0x10)
+                3      => x"AC0B000C",
+                4      => x"012A4030",
+                5      => x"AC080010",
                 others => x"00000000"
     );
 
