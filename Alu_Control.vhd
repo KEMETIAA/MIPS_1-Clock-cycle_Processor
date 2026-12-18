@@ -21,6 +21,6 @@ entity Alu_Control is
          "1100" when Alu_Op = "10" and funct ="100111" else --nor'
          "0001" when Alu_Op = "10" and funct ="100101" else --or
          "0110" when Alu_Op = "10" and funct ="100010" else --sub
-         "0111" when Alu_Op = "11" else "0000";--STL 
+         "0111" when Alu_Op = "10" and funct ="101010" else "0000";--SLT 
     
     end HadiDigger;

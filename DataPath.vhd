@@ -30,7 +30,7 @@ begin
 
     funct <= instr(5 downto 0);
     memwrite <= MemoryWrite;
-    writeData <= RegWriteData;
+    writeData <= read_data2;
     dataAddr<=alu_res;
 
     Program_Counter : PC port map(

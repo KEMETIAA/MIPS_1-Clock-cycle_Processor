@@ -24,7 +24,7 @@ begin
         reset <= '1';
         wait for 100 ns;
         reset <= '0';
-        for i in  1 to 20 loop
+        for i in  1 to 32 loop
             clk<='0'; wait for clkperiod/2;
             clk<='1'; wait for clkperiod/2;
         end loop;

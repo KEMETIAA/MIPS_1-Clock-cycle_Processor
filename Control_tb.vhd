@@ -52,12 +52,12 @@ process
         instruction <= "000010"; wait for 100 ns; -- Jump
         instruction <= "000100"; wait for 100 ns; -- beq
         instruction <= "011100"; wait for 100 ns; -- JALM
-        instruction <= "100000"; wait for 100 ns; -- bge
-        instruction <= "100001"; wait for 100 ns; -- bgt
         instruction <= "100011"; wait for 100 ns; -- lw
+        instruction <= "101011"; wait for 100 ns; -- sw
+        instruction <= "100001"; wait for 100 ns; -- bgt
+        instruction <= "100000"; wait for 100 ns; -- bge
         instruction <= "101000"; wait for 100 ns; -- ble
         instruction <= "101001"; wait for 100 ns; -- blt
-        instruction <= "101011"; wait for 100 ns; -- sw
         wait; 
     end process;
 end tb_arch;
