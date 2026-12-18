@@ -1,51 +1,57 @@
 v 4
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "DataMemory_tb.vhd" "2bcb5e84d79e1308bbcc43eb9a9c15be4a5966ef" "20261218230940.842":
+  entity datamemory_tb at 1( 0) + 0 on 2128;
+  architecture behaviour of datamemory_tb at 7( 88) + 0 on 2129;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "RegisterFile_tb.vhd" "b9b9cb59a91503911939af6ae2014d2850d1ed5d" "20261218230310.981":
+  entity registerfile_tb at 1( 0) + 0 on 2124;
+  architecture behaviour of registerfile_tb at 7( 98) + 0 on 2125;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "Alu_Control_tb.vhd" "a67bebb308610c2de1e693edf2cc39806148af66" "20261218230137.505":
+  entity alu_control_tb at 1( 0) + 0 on 2120;
+  architecture sim of alu_control_tb at 7( 96) + 0 on 2121;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "SignExtend_tb.vhd" "11c04d3f20929a4284bbbe4de2b967ec74712711" "20261218225952.069":
+  entity signextend_tb at 1( 0) + 0 on 2116;
+  architecture tb_arch of signextend_tb at 7( 94) + 0 on 2117;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "Control_tb.vhd" "24ba5b020045418e29180c72244f4f8fbda116aa" "20261218225638.187":
+  entity control_tb at 1( 0) + 0 on 2108;
+  architecture tb_arch of control_tb at 7( 89) + 0 on 2109;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "alu_tb.vhd" "1bc0a2d1d5e5435dbe4a3a67628df36dc3b9ab39" "20261218225428.700":
+  entity alu_tb at 1( 0) + 0 on 2104;
+  architecture behaviour of alu_tb at 8( 82) + 0 on 2105;
 file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "datapath_tb.vhd" "7117cfbd28c62e5c630c6b15f47cf2c99e0080aa" "20261218223110.404":
   entity datapath_tb at 1( 0) + 0 on 2100;
   architecture behaviour of datapath_tb at 7( 90) + 0 on 2101;
-file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "SignExtend.vhd" "c5f3a81900c2bb2e2cbfaf537c6b4179ae0d8987" "20261218223110.331":
-  entity signextend at 1( 0) + 0 on 2096;
-  architecture signextendarch of signextend at 11( 202) + 0 on 2097;
-file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "ShiftLeft2.vhd" "8b717729d50613389da81e9eb335a9ee873eb8b7" "20261218223110.303":
-  entity shiftleft2 at 1( 0) + 0 on 2094;
-  architecture shiftarch of shiftleft2 at 16( 323) + 0 on 2095;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "SignExtend.vhd" "c5f3a81900c2bb2e2cbfaf537c6b4179ae0d8987" "20261218225952.020":
+  entity signextend at 1( 0) + 0 on 2114;
+  architecture signextendarch of signextend at 11( 202) + 0 on 2115;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "ShiftLeft2.vhd" "8b717729d50613389da81e9eb335a9ee873eb8b7" "20261218225841.083":
+  entity shiftleft2 at 1( 0) + 0 on 2110;
+  architecture shiftarch of shiftleft2 at 16( 323) + 0 on 2111;
 file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "PC.vhd" "a44dc86bcf6b6b1ad767642864cd3a32278cca35" "20261218223110.226":
   entity pc at 4( 148) + 0 on 2090;
   architecture behavioral of pc at 17( 604) + 0 on 2091;
-file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "DataMemory.vhd" "7957532b44c0c7404f1754514f2f43ac3830f60a" "20261218223110.150":
-  entity datamemory at 1( 0) + 0 on 2086;
-  architecture behavioral of datamemory at 16( 392) + 0 on 2087;
-file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "Control.vhd" "a7b457e29af1b110f7b4c2c3f6633680ffadff8e" "20261218223110.067":
-  entity control at 1( 0) + 0 on 2083;
-  architecture controlarch of control at 26( 645) + 0 on 2084;
-file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "alu.vhd" "0baf9741f0e04e6d3024f4ee95d1d84f508b5a86" "20261218223109.983":
-  entity alu at 1( 0) + 0 on 2079;
-  architecture alu_arch of alu at 15( 354) + 0 on 2080;
-file "H:\Logic Design and Computer Organization Major Task\VHDL Files\" "RegisterFile_tb.vhd" "b9b9cb59a91503911939af6ae2014d2850d1ed5d" "20261215180654.213":
-  entity registerfile_tb at 1( 0) + 0 on 399;
-  architecture behaviour of registerfile_tb at 7( 98) + 0 on 400;
-file "H:\Logic Design and Computer Organization Major Task\VHDL Files\" "alu_tb.vhd" "979f06f09721b663816baca5d7f82d9fa6e4e69f" "20261215180653.707":
-  entity alu_tb at 1( 0) + 0 on 380;
-  architecture behaviour of alu_tb at 7( 80) + 0 on 381;
-file "H:\Logic Design and Computer Organization Major Task\VHDL Files\" "Control_tb.vhd" "2d021d53b5b09ecba9b33f7b9370cabb860241b1" "20261215180653.780":
-  entity control_tb at 1( 0) + 0 on 384;
-  architecture tb_arch of control_tb at 7( 89) + 0 on 385;
-file "H:\Logic Design and Computer Organization Major Task\VHDL Files\" "SignExtend_tb.vhd" "11c04d3f20929a4284bbbe4de2b967ec74712711" "20261215180654.384":
-  entity signextend_tb at 1( 0) + 0 on 407;
-  architecture tb_arch of signextend_tb at 7( 94) + 0 on 408;
-file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "Alu_Control.vhd" "e9abf225b4823a8bec93416e65771dc1e5c09bec" "20261218223110.014":
-  entity alu_control at 1( 0) + 0 on 2081;
-  architecture hadidigger of alu_control at 12( 265) + 4 on 2082;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "DataMemory.vhd" "7957532b44c0c7404f1754514f2f43ac3830f60a" "20261218230940.801":
+  entity datamemory at 1( 0) + 0 on 2126;
+  architecture behavioral of datamemory at 16( 392) + 0 on 2127;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "Control.vhd" "a7b457e29af1b110f7b4c2c3f6633680ffadff8e" "20261218225638.154":
+  entity control at 1( 0) + 0 on 2106;
+  architecture controlarch of control at 26( 645) + 0 on 2107;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "alu.vhd" "0baf9741f0e04e6d3024f4ee95d1d84f508b5a86" "20261218225428.659":
+  entity alu at 1( 0) + 0 on 2102;
+  architecture alu_arch of alu at 15( 354) + 0 on 2103;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "Alu_Control.vhd" "e9abf225b4823a8bec93416e65771dc1e5c09bec" "20261218230137.468":
+  entity alu_control at 1( 0) + 0 on 2118;
+  architecture hadidigger of alu_control at 12( 265) + 4 on 2119;
 file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "CPUPackage.vhd" "6e220fca3b8dfc1c330f27e90cf6252fbb943c6c" "20261218223110.112":
   package cpupackage at 1( 0) + 0 on 2085;
 file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "InstructionMemory.vhd" "8c4021e5439671bbf022dfbb010c1161c20d02c2" "20261218223110.189":
   entity instructionmemory at 1( 0) + 0 on 2088;
   architecture behavioral of instructionmemory at 14( 317) + 0 on 2089;
-file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "RegisterFile.vhd" "8e9d67c0037e36a222c5349fa67cfed0a1ea96f2" "20261218223110.272":
-  entity registerfile at 1( 0) + 0 on 2092;
-  architecture register_file_arch of registerfile at 19( 544) + 0 on 2093;
-file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "ShiftLeft2_tb.vhd" "e2aba7bacc2926d54856dcc629b8e5f590905fe1" "20261217115521.599":
-  entity shiftleft2_tb at 1( 0) + 0 on 1889;
-  architecture sim of shiftleft2_tb at 7( 94) + 0 on 1890;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "RegisterFile.vhd" "8e9d67c0037e36a222c5349fa67cfed0a1ea96f2" "20261218230310.937":
+  entity registerfile at 1( 0) + 0 on 2122;
+  architecture register_file_arch of registerfile at 19( 544) + 0 on 2123;
+file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "ShiftLeft2_tb.vhd" "e2aba7bacc2926d54856dcc629b8e5f590905fe1" "20261218225841.117":
+  entity shiftleft2_tb at 1( 0) + 0 on 2112;
+  architecture sim of shiftleft2_tb at 7( 94) + 0 on 2113;
 file "C:\programming\VHDL\MIPS_1-Clock-cycle_Processor\" "DataPath.vhd" "74a61dcbb2bc5c175f68858f8db8623e11ba6ad2" "20261218223110.365":
   entity datapath at 1( 0) + 0 on 2098;
   architecture datapath_arch of datapath at 18( 544) + 0 on 2099;

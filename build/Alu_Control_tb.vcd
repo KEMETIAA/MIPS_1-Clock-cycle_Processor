@@ -1,0 +1,72 @@
+$date
+  Sat Dec 19 01:01:37 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module alu_control_tb $end
+$var reg 2 ! tb_alu_op[1:0] $end
+$var reg 6 " tb_funct[5:0] $end
+$var reg 4 # tb_alu_op_in[3:0] $end
+$scope module uut $end
+$var reg 2 $ alu_op[1:0] $end
+$var reg 6 % funct[5:0] $end
+$var reg 4 & alu_op_in[3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b00 !
+b000000 "
+b0010 #
+b00 $
+b000000 %
+b0010 &
+#10000000
+b01 !
+b0110 #
+b01 $
+b0110 &
+#20000000
+b10 !
+b100000 "
+b0010 #
+b10 $
+b100000 %
+b0010 &
+#30000000
+b100100 "
+b0000 #
+b100100 %
+b0000 &
+#40000000
+b100111 "
+b1100 #
+b100111 %
+b1100 &
+#50000000
+b100101 "
+b0001 #
+b100101 %
+b0001 &
+#60000000
+b100010 "
+b0110 #
+b100010 %
+b0110 &
+#70000000
+b11 !
+b101010 "
+b0000 #
+b11 $
+b101010 %
+b0000 &

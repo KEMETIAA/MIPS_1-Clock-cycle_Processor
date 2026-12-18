@@ -1,5 +1,5 @@
 $date
-  Thu Dec 10 22:35:52 2026
+  Sat Dec 19 00:56:38 2026
 $end
 $version
   GHDL v0
@@ -25,32 +25,30 @@ $var reg 2 ( aluop[1:0] $end
 $var reg 1 ) memwrite $end
 $var reg 1 * alusrc $end
 $var reg 1 + regwrite $end
-$var reg 1 , lwr $end
-$var reg 1 - bg $end
-$var reg 1 . orequal $end
-$var reg 1 / bspecial $end
-$var reg 1 0 jm $end
-$var reg 1 1 jal $end
-$var reg 1 2 jr $end
+$var reg 1 , bg $end
+$var reg 1 - orequal $end
+$var reg 1 . bspecial $end
+$var reg 1 / jm $end
+$var reg 1 0 jal $end
+$var reg 1 1 jr $end
 $scope module uut $end
-$var reg 6 3 instruction[5:0] $end
-$var reg 6 4 funct[5:0] $end
-$var reg 1 5 regdst $end
-$var reg 1 6 jump $end
-$var reg 1 7 branch $end
-$var reg 1 8 memread $end
-$var reg 1 9 memtoreg $end
-$var reg 2 : aluop[1:0] $end
-$var reg 1 ; memwrite $end
-$var reg 1 < alusrc $end
-$var reg 1 = regwrite $end
-$var reg 1 > lwr $end
-$var reg 1 ? bg $end
-$var reg 1 @ orequal $end
-$var reg 1 A bspecial $end
-$var reg 1 B jm $end
-$var reg 1 C jal $end
-$var reg 1 D jr $end
+$var reg 6 2 instruction[5:0] $end
+$var reg 6 3 funct[5:0] $end
+$var reg 1 4 regdst $end
+$var reg 1 5 jump $end
+$var reg 1 6 branch $end
+$var reg 1 7 memread $end
+$var reg 1 8 memtoreg $end
+$var reg 2 9 aluop[1:0] $end
+$var reg 1 : memwrite $end
+$var reg 1 ; alusrc $end
+$var reg 1 < regwrite $end
+$var reg 1 = bg $end
+$var reg 1 > orequal $end
+$var reg 1 ? bspecial $end
+$var reg 1 @ jm $end
+$var reg 1 A jal $end
+$var reg 1 B jr $end
 $upscope $end
 $upscope $end
 $enddefinitions $end
@@ -72,175 +70,181 @@ b10 (
 0/
 00
 01
-02
+b000000 2
 b000000 3
-b000000 4
-15
+14
+05
 06
 07
 08
-09
-b10 :
+b10 9
+0:
 0;
-0<
-1=
+1<
+0=
 0>
 0?
 0@
 0A
 0B
-0C
-0D
 #100000000
 b001001 "
+10
 11
-12
-b001001 4
-15
-b10 :
-1=
-1C
-1D
+b001001 3
+14
+b10 9
+1<
+1A
+1B
 #200000000
 b000001 !
 b000000 "
 0#
+1&
 b00 (
+1*
 0+
-10
+1/
+00
 01
-02
-b000001 3
-b000000 4
-05
-b00 :
-0=
-1B
-0C
-0D
+b000001 2
+b000000 3
+04
+17
+b00 9
+1;
+0<
+1@
+0A
+0B
 #300000000
+b100000 !
+b110000 "
+1%
+0&
+b01 (
+0*
+1-
+1.
+0/
+b100000 2
+b110000 3
+16
+07
+b01 9
+0;
+1>
+1?
+0@
+#400000000
 b000010 !
 1$
-00
-b000010 3
-16
-0B
-#400000000
+0%
+b00 (
+0-
+0.
+b000010 2
+15
+06
+b00 9
+0>
+0?
+#500000000
 b000100 !
 0$
 1%
 b01 (
-b000100 3
-06
-17
-b01 :
-#500000000
-b011100 !
-0%
-b00 (
-10
-11
-b011100 3
-07
-b00 :
-1B
-1C
+b000100 2
+05
+16
+b01 9
 #600000000
-b100000 !
-1%
-b01 (
-1.
-1/
-00
-01
-b100000 3
-17
-b01 :
-1@
-1A
-0B
-0C
-#700000000
-b100001 !
-1-
-0.
-b100001 3
-17
-b01 :
-1?
-0@
-1A
-#800000000
-b100011 !
+b011100 !
+1$
 0%
 1&
-1'
 b00 (
 1*
 1+
-0-
+1/
+10
+b011100 2
+15
+06
+17
+b00 9
+1;
+1<
+1@
+1A
+#700000000
+b100011 !
+0$
+1'
 0/
-b100011 3
-07
+00
+b100011 2
+05
+17
 18
-19
-b00 :
+1;
 1<
-1=
-0?
+0@
 0A
-#900000000
-b100110 !
-1,
-b100110 3
-18
-19
-1<
-1=
-1>
-#1000000000
-b101000 !
-1%
+#800000000
+b101011 !
 0&
 0'
-b01 (
-0*
+1)
 0+
+b101011 2
+07
+08
+1:
+1;
+0<
+#900000000
+b100001 !
+1%
+b01 (
+0)
+0*
+1,
+1.
+b100001 2
+16
+b01 9
+0:
+0;
+1=
+1?
+#1000000000
+b100000 !
 0,
 1-
-1.
-1/
-b101000 3
-17
-08
-09
-b01 :
-0<
+b100000 2
+16
+b01 9
+0=
+1>
+1?
+#1100000000
+b101000 !
+1,
+b101000 2
+16
+b01 9
+1=
+1>
+1?
+#1200000000
+b101001 !
+0,
+0-
+b101001 2
+16
+b01 9
 0=
 0>
 1?
-1@
-1A
-#1100000000
-b101001 !
-0-
-0.
-b101001 3
-17
-b01 :
-0?
-0@
-1A
-#1200000000
-b101011 !
-0%
-b00 (
-1)
-1*
-0/
-b101011 3
-07
-b00 :
-1;
-1<
-0A

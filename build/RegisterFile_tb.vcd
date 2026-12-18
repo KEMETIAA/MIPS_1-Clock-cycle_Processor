@@ -1,5 +1,5 @@
 $date
-  Mon Nov 30 18:25:34 2026
+  Sat Dec 19 01:03:11 2026
 $end
 $version
   GHDL v0
@@ -26,7 +26,7 @@ $var reg 1 % write_ena $end
 $var reg 32 & data1[31:0] $end
 $var reg 32 ' data2[31:0] $end
 $var reg 1 ( clk $end
-$scope module uut $end
+$scope module unitundertest $end
 $var reg 5 ) read_sel1[4:0] $end
 $var reg 5 * read_sel2[4:0] $end
 $var reg 5 + write_sel[4:0] $end
