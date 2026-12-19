@@ -9,7 +9,7 @@ entity Alu_Control is
     );
     end Alu_Control;
 
-    architecture HadiDigger of Alu_Control is
+    architecture Behavioral of Alu_Control is
     
     begin
       Alu_op_in <=
@@ -18,9 +18,9 @@ entity Alu_Control is
          "0010" when Alu_Op = "10" and funct ="100000" else --add
          "0010" when Alu_Op = "10" and funct ="110000" else --lwr
          "0000" when Alu_Op = "10" and funct ="100100" else --and
-         "1100" when Alu_Op = "10" and funct ="100111" else --nor'
+         "1100" when Alu_Op = "10" and funct ="100111" else --nor
          "0001" when Alu_Op = "10" and funct ="100101" else --or
          "0110" when Alu_Op = "10" and funct ="100010" else --sub
-         "0111" when Alu_Op = "10" and funct ="101010" else "0000";--SLT 
+         "0111" when Alu_Op = "10" and funct ="101010" else "0000";--slt
     
-    end HadiDigger;
+    end Behavioral;

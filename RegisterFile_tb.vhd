@@ -5,10 +5,10 @@ entity RegisterFile_tb is
 end RegisterFile_tb;
 
 architecture behaviour of RegisterFile_tb is 
-       signal read_sel1 :  STD_LOGIC_VECTOR(4 downto 0);
-       signal read_sel2 :  STD_LOGIC_VECTOR(4 downto 0);
-       signal write_sel :  STD_LOGIC_VECTOR(4 downto 0);
-       signal write_data :  STD_LOGIC_VECTOR(31 downto 0);
+       signal read_sel1 :  STD_LOGIC_VECTOR(4 downto 0) := "00000";
+       signal read_sel2 :  STD_LOGIC_VECTOR(4 downto 0) := "00000";
+       signal write_sel :  STD_LOGIC_VECTOR(4 downto 0) := "00000";
+       signal write_data :  STD_LOGIC_VECTOR(31 downto 0) := x"00000000";
        signal write_ena:  STD_LOGIC:='0';
        signal data1:  STD_LOGIC_VECTOR(31 downto 0);
        signal data2:  STD_LOGIC_VECTOR(31 downto 0);

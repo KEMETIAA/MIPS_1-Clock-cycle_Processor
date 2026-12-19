@@ -5,8 +5,8 @@ entity DataMemory_tb is
 end DataMemory_tb;
 
 architecture behaviour of DataMemory_tb is
-    signal address : STD_LOGIC_VECTOR(31 downto 0);
-    signal writeData : STD_LOGIC_VECTOR(31 downto 0);
+    signal address : STD_LOGIC_VECTOR(31 downto 0) := x"00000000";
+    signal writeData : STD_LOGIC_VECTOR(31 downto 0) := x"00000000";
     signal memWrite : STD_LOGIC:='0';
     signal memRead : STD_LOGIC:='0';
     signal readData : STD_LOGIC_VECTOR(31 downto 0);

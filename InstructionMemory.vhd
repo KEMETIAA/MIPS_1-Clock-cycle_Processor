@@ -7,7 +7,7 @@ entity InstructionMemory is
         clk : in std_logic;
         address : in std_logic_vector(31 downto 0);
         memRead: in std_logic;
-        readData : out std_logic_vector(31 downto 0)
+        readData : out std_logic_vector(31 downto 0) := x"00000000"
     );
 end InstructionMemory;
 

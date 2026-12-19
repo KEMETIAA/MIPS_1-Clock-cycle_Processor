@@ -4,23 +4,19 @@ use work.CPUPackage.all;
 
 entity DataPath is
      port(
-       clk, reset   : in  STD_LOGIC;
-    --  -- -- instr        : in  STD_LOGIC_VECTOR(31 downto 0);
-    --  -- -- zero         : out STD_LOGIC;
-    --  -- -- aluoperation : in  STD_LOGIC_VECTOR(3 downto 0);
-    --  -- -- regwrite     : in  STD_LOGIC;
-    --   aluout       : buffer STD_LOGIC_VECTOR(31 downto 0)
+      clk, reset   : in  STD_LOGIC;
       writeData, dataAddr: out STD_LOGIC_VECTOR(31 downto 0);
       memwrite : out STD_LOGIC
     );
 end DataPath;
 
 architecture DataPath_arch of DataPath is
-    signal read_data1,addressorjump,finaladdress,addressorbranch,branchaddress,jaddress,shiftedbranchaddress,read_data2,nextpc,immediate,alu_res,instr,memorydata,RegWriteData,alu_b : STD_LOGIC_VECTOR(31 downto 0);
+    signal read_data1,addressorjump,finaladdress,addressorbranch,branchaddress,jaddress,shiftedbranchaddress,read_data2,nextpc,immediate,memorydata,RegWriteData,alu_b : STD_LOGIC_VECTOR(31 downto 0);
+    signal instr, alu_res : STD_LOGIC_VECTOR(31 downto 0) := x"00000000";
     signal PC_IN,PC_OUT : std_logic_vector(31 downto 0) := x"00000000";
     signal funct : STD_LOGIC_VECTOR(5 downto 0);
     signal RegDst,Jump,zero,PCSrc, Branch, MemRead, MemtoReg, MemoryWrite, ALUSrc, RegWrite : STD_LOGIC;
-    signal bg, orequal, bspecial, JM, JAL, JR : STD_LOGIC;
+    signal JM, JAL, JR : STD_LOGIC;
     signal ALUOp : STD_LOGIC_VECTOR(1 downto 0);
     signal writeReg : STD_LOGIC_VECTOR(4 downto 0);
     signal aluoperation : STD_LOGIC_VECTOR(3 downto 0);
@@ -61,9 +57,6 @@ begin
         MemWrite => MemoryWrite,
         ALUSrc => ALUSrc,
         RegWrite => RegWrite,
-        bg => bg,
-        orequal => orequal,
-        bspecial => bspecial,
         JM => JM,
         JAL => JAL,
         JR => JR
@@ -84,7 +77,7 @@ begin
             data2      => read_data2
         );
 
-     SignExtender : SignExtend -- we didnt build yet
+     SignExtender : SignExtend
      port map(
         a => instr(15 downto 0),
         b => immediate

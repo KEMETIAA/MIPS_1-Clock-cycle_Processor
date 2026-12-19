@@ -14,9 +14,6 @@ entity Control is
     MemWrite : out STD_LOGIC;
     ALUSrc : out STD_LOGIC;
     RegWrite : out STD_LOGIC;
-    bg : out STD_LOGIC;
-    orequal : out STD_LOGIC;
-    bspecial : out STD_LOGIC;
     JM : out STD_LOGIC;
     JAL : out STD_LOGIC;
     JR : out STD_LOGIC
@@ -36,9 +33,6 @@ begin
     MemWrite <= '0';
     ALUSrc   <= '0';
     RegWrite <= '0';
-    bg       <= '0';
-    orequal  <= '0';
-    bspecial <= '0';
     JM       <= '0';
     JAL      <= '0';
     JR       <= '0';
@@ -74,7 +68,7 @@ begin
         ALUSrc   <= '1';
     end if;
 
-    if instruction = "000010" then
+    if instruction = "000010" then -- j
         Jump     <= '1'; 
     end if;
 
@@ -83,47 +77,17 @@ begin
         ALUOp    <= "01";
     end if;
 
-    if instruction = "100000" then -- bge
-        Branch   <= '1';
-        ALUOp    <= "01";
-        bspecial <= '1';
-        orequal<='1';
-    end if;
-    
-    if instruction = "100001" then -- bgt
-        Branch   <= '1';
-        ALUOp    <= "01";
-        bspecial <= '1';
-        bg<='1';
-    end if;
-
-    if instruction = "101000" then -- ble
-        Branch   <= '1';
-        ALUOp    <= "01";
-        bspecial <= '1';
-        bg<='1';
-        orequal<='1';
-    end if;
-
-    if instruction = "101001" then -- blt
-        Branch   <= '1';
-        ALUOp    <= "01";
-        bspecial <= '1';
-    end if;
-
     if instruction = "000001" then -- JM
         JM       <= '1';  
         MemRead  <= '1';
         ALUSrc   <= '1';
-
     end if;
+
     if instruction = "000011" then -- JAL
        JAL<='1';
        Jump<='1';
        RegWrite<='1';
-
     end if;
-
 
     if instruction = "011100" then -- JALM
         JM       <= '1';

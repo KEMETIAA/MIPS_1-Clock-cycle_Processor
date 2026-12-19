@@ -30,9 +30,6 @@ package CPUPackage is
         MemWrite : out STD_LOGIC;
         ALUSrc : out STD_LOGIC;
         RegWrite : out STD_LOGIC;
-        bg : out STD_LOGIC;
-        orequal : out STD_LOGIC;
-        bspecial : out STD_LOGIC;
         JM : out STD_LOGIC;
         JAL : out STD_LOGIC;
         JR : out STD_LOGIC
@@ -43,7 +40,7 @@ package CPUPackage is
         data1: in STD_LOGIC_VECTOR(31 downto 0);
         data2: in STD_LOGIC_VECTOR(31 downto 0);
         aluop: in STD_LOGIC_VECTOR(3 downto 0);
-        dataout : out STD_LOGIC_VECTOR(31 downto 0);
+        dataout : out STD_LOGIC_VECTOR(31 downto 0) := x"00000000";
         zflag : out STD_LOGIC
         );
     end component;
@@ -71,14 +68,14 @@ package CPUPackage is
         clk : in std_logic;
         address : in std_logic_vector(31 downto 0);
         memRead: in std_logic;
-        readData : out std_logic_vector(31 downto 0)
+        readData : out std_logic_vector(31 downto 0) := x"00000000"
     );
     end component;
     component PC IS
     PORT (
-        clk,rst : IN  STD_LOGIC := '0';     -- input pin (1 bit)
-        pc_in : IN  STD_LOGIC_VECTOR(31 DOWNTO 0) := x"00000000"; -- input pin (32 bits)
-        pc_out : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)      -- output pin (32 bits)
+        clk,rst : IN  STD_LOGIC := '0';
+        pc_in : IN  STD_LOGIC_VECTOR(31 DOWNTO 0) := x"00000000";
+        pc_out : OUT STD_LOGIC_VECTOR(31 DOWNTO 0) := x"00000000"
     );
     END component;
 
